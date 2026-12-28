@@ -1,0 +1,31 @@
+# Tones
+ma|ma1 ma2 ma3 ma4|The four tones|1 stays high and flat. 2 rises, like asking "huh?". 3 dips low. 4 falls sharply, like "No!".
+tshi|shi1 shi2 shi3 shi4|shi|Curl your tongue back a little. The i here is only a buzz, not "ee".
+tyi|yi1 yi2 yi3 yi4|yi|Say "ee".
+twu|wu1 wu2 wu3 wu4|wu|Say "oo" with round lips.
+tba|ba1 ba2 ba3 ba4|ba|Unaspirated: no puff of air.
+ttang|tang1 tang2 tang3 tang4|tang|With a puff of air on the t. 糖 (táng) is sugar, 汤 (tāng) is soup.
+tmai|mai2 mai3 mai4|mai|买 (mǎi) is to buy, 卖 (mài) is to sell. Only the tone tells them apart.
+twen|wen1 wen2 wen3 wen4|wen|吻 (wěn) is to kiss, 问 (wèn) is to ask. Take care with this one!
+tyu|yu1 yu2 yu3 yu4|yu|Say "ee" and round your lips without moving your tongue.
+tji|ji1 ji2 ji3 ji4|ji|Like "jee" with the tongue tip down behind the lower teeth.
+# Starts
+bpmf|ba1 pa1 ma1 fa1|b p m f|b is a soft p with no air. p has a strong puff of air. Hold your hand in front of your mouth to feel it.
+dtnl|da1 ta1 na1 la1|d t n l|d has no puff of air, t has one.
+gkh|ga1 ka1 ha1|g k h|g has no puff of air, k has one. h is rougher than in English, close to the "ch" in "loch".
+jqx|ji1 qi1 xi1|j q x|Smile, and keep the tongue tip down. j is like "jeep", q is like "cheap" with a puff, x is between "see" and "she".
+zhchshr|zhi1 chi1 shi1 ri4|zh ch sh r|Curl the tongue tip back. zh has no puff, ch has one. r is a soft buzz.
+zcs|zi1 ci1 si1|z c s|z is the "ds" in "beds", c is the "ts" in "cats" with a puff, s is as in English.
+zzh|zi4 zhi4 ci4 chi4 si4 shi4|z or zh, c or ch, s or sh|Flat tongue for z, c, s. Curled tongue for zh, ch, sh.
+jzh|ju1 zhu1 qu1 chu1 xu1 shu1|j or zh, q or ch, x or sh|After j, q and x, the letter u is really ü.
+nl|na4 la4 nu3 lu3 nv3 lv3|n or l, u or ü|Only n and l can go with both u and ü, so there the dots are written.
+# Endings
+simple|a1 e4 yi1 wu1 yu1|a e i u ü|e is like the "er" in British "her", without the r.
+two|ai4 bei1 ao4 ou1|ai ei ao ou|ai as in "eye", ei as in "day", ao as in "now", ou as in "so".
+nng|ban1 bang1 ben1 beng1 bin1 bing1|n or ng|For ng, the sound ends at the back of the mouth and you hear no hard g.
+ifam|xia1 xie1 xiu1 xiao1|ia ie iu iao|iu is short for i-ou: xiū sounds like "sh-yo".
+inasal|xian1 xiang1 xin1 xing1 xiong1|ian iang in ing iong|ian sounds like "yen", not "yan".
+ufam|gua1 guo1 gui1 guai1|ua uo ui uai|ui is short for u-ei: guī sounds like "gway".
+unasal|guan1 guang1 gun3 gong1|uan uang un ong|un is short for u-en: gǔn sounds like "gwen".
+yfam|jue2 juan1 jun1 ju1|üe üan ün ü|After j, q, x and y the dots are left out, but it is still ü.
+er|er2 er3 er4|er|儿, 耳 and 二. Beijing speech also adds this r to the end of many words.

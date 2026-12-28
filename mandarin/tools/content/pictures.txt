@@ -1,0 +1,12 @@
+# nature|Nature
+木山川日月火水土石田雨竹花
+# body|People & body
+人口目耳手足女子力心
+# animals|Animals & things
+犬牛马鸟鱼虫贝米车门刀
+# numbers|Numbers
+一二三四五六七八九十百千
+# places|Direction & size
+上下中大小左右入出
+# joined|Put together
+林森本休明好男岩鸣东见安

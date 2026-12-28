@@ -1,0 +1,168 @@
+# 1
+G|你是老师＿？|吗;了;的;很|吗 at the end turns a statement into a yes-no question.
+G|我＿学生。|是;很;有;在|是 links two nouns: I am a student.
+G|他＿去学校。|不;吗;的;呢|不 goes before the verb to say "doesn't" or "isn't going to".
+G|这是我＿书。|的;了;吗;呢|的 shows possession: my book.
+G|我有两＿朋友。|个;本;杯;件|个 is the general counting word, used for people.
+G|桌子上＿一杯茶。|有;去;叫;吃|Place + 有 + thing means "there is".
+G|妈妈＿家做饭。|在;是;有;叫|在 + place comes before the verb.
+G|今天＿冷。|很;是;有;的|Adjectives usually take 很, not 是.
+G|你＿喝什么？|想;很;是;的|想 + verb means "want to".
+G|我吃＿饭了。|完;在;的;很|完 after a verb says the action is finished.
+G|我会＿汉语。|说;坐;穿;吃|说 goes with languages.
+G|你＿岁？|几;什么;哪;怎么|几岁 asks a child's age. 几 is for small numbers.
+V|我口渴，想喝＿。|水;饭;书;衣服|水 is water. 喝 means to drink.
+V|他在医院工作，他是＿。|医生;学生;老师;儿子|医院 is a hospital, so 医生, doctor.
+V|明天是星期一，今天是＿。|星期天;星期二;星期三;星期五|The day before Monday is Sunday, 星期天.
+V|我＿看电影。|喜欢;再见;漂亮;谢谢|喜欢 + verb means "like to".
+V|外面在下雨，＿坐出租车吧。|我们;什么;怎么;哪里|我们 is "we": let's take a taxi.
+V|苹果多少＿一斤？|钱;月;年;个|多少钱 asks the price.
+R|我叫李明，是中国人。我家有四口人：爸爸、妈妈、姐姐和我。我爸爸是医生，妈妈是老师。|What does Li Ming's mother do?|She is a teacher.;She is a doctor.;She is a student.;She works in a shop.|妈妈是老师 means "Mum is a teacher".
+R|今天是星期六，我不上班。上午我去商店买东西，下午和朋友一起看电影。|When does the writer see a film?|In the afternoon;In the morning;On Sunday;After work|下午和朋友一起看电影: in the afternoon, with a friend.
+R|这是我的猫。它很小，很漂亮。它喜欢睡觉，不喜欢吃鱼。|What does the cat dislike?|Fish;Sleeping;Milk;Playing|不喜欢吃鱼: it doesn't like eating fish.
+R|王老师，对不起，我今天生病了，不能去上课。我现在在医院。|Why isn't the writer going to class?|They are ill.;They are working.;They are at the cinema.;It is raining.|我今天生病了: I'm ill today.
+L|A:你好，苹果多少钱？B:五块钱一斤。A:我买两斤。|How much will the customer pay?|10 yuan;5 yuan;2 yuan;7 yuan|Five yuan per 斤, times two.
+L|A:你几点上班？B:我八点半上班。A:现在八点了，快走吧！|What time is it now?|8:00;8:30;7:30;9:00|现在八点了: it's eight now.
+L|A:你喝茶还是咖啡？B:我喝茶，谢谢。|What will the second person drink?|Tea;Coffee;Water;Milk|我喝茶: I'll have tea.
+L|A:你妈妈在家吗？B:不在，她去商店了。|Where is the mother?|At the shop;At home;At school;At the hospital|她去商店了: she has gone to the shop.
+L|A:那个人是谁？B:他是我的汉语老师。|Who is the man?|A Chinese teacher;A doctor;A classmate;A father|汉语老师 is a Chinese teacher.
+# 2
+G|我＿吃过中国菜。|没;别;很;把|没 + verb + 过 says you have never done it.
+G|今天＿昨天热。|比;跟着;从;离|A 比 B + adjective compares: hotter than yesterday.
+G|他跑＿很快。|得;的;地;了|得 links a verb to how it is done.
+G|虽然很累，＿他很高兴。|但是;所以;因为;就|虽然...但是... means "although..., still...".
+G|因为下雨，＿我们没去公园。|所以;但是;虽然;还是|因为...所以... is "because..., so...".
+G|我家＿学校很近。|离;从;到;比|A 离 B gives the distance between two places.
+G|你＿玩手机了，快睡觉。|别;很;把;从|别 + verb + 了 tells someone to stop.
+G|门开＿呢。|着;过;得;的|着 shows a state that continues: the door is open.
+G|我＿北京来的。|从;离;往;在|从 marks the starting point.
+G|他已经走＿。|了;着;吗;得|已经...了 means "already".
+G|你想喝茶＿咖啡？|还是;但是;因为;所以|还是 offers a choice in a question.
+G|这本书我看了两＿。|次;个;件;张|次 counts how many times.
+V|我的手表＿了，现在几点？|坏;高;忙;远|坏了 means broken.
+V|他每天早上去公园＿。|跑步;睡觉;考试;上网|跑步 is to go running.
+V|祝你生日＿！|快乐;快要;高中;便宜|生日快乐: happy birthday.
+V|我不知道怎么走，你可以＿我吗？|告诉;介绍;准备;希望|告诉 is to tell.
+V|天＿了，可能要下雨。|阴;晴;长;近|阴 is overcast.
+V|这件衣服太＿了，有没有便宜的？|贵;快;远;白|贵 is expensive, the opposite of 便宜.
+R|小李每天坐公交车上班，要一个小时。昨天他买了一辆新车，今天开车上班，只用了二十分钟。|How did Xiao Li get to work today?|By car;By bus;By metro;On foot|今天开车上班: he drove today.
+R|各位同学，明天的考试从九点开始。请大家八点四十到教室，别忘了带笔。手机请放在书包里。|What time should students arrive?|8:40;9:00;8:14;9:40|请大家八点四十到教室.
+R|我和丈夫都喜欢旅游。去年我们去了北京，今年想去上海，因为我丈夫的姐姐住在那里。|Why do they want to go to Shanghai?|A relative lives there.;They like the food.;It is near Beijing.;The tickets are cheap.|丈夫的姐姐住在那里: the husband's sister lives there.
+R|我的中文老师姓张。她说话很慢，所以我都能听懂。她常常笑，大家都喜欢她。|Why can the student understand the teacher?|She speaks slowly.;She laughs a lot.;She speaks English.;She writes everything.|她说话很慢，所以我都能听懂.
+L|A:你怎么没来上课？B:我身体不舒服，去医院了。|Why did he miss class?|He felt unwell.;He got up late.;He was at work.;He forgot.|身体不舒服: not feeling well.
+L|A:飞机几点到？B:三点二十。A:还有十分钟，我们快到机场了。|What time is it now?|3:10;3:20;3:30;2:50|The plane lands at 3:20 and there are ten minutes left.
+L|A:你的房间真大！B:房间大，但是离公司太远了。|What is the problem with the room?|It is far from work.;It is too small.;It is too expensive.;It is noisy.|离公司太远了: too far from the company.
+L|A:这条裤子怎么样？B:颜色好看，就是有点儿长。|What does the second person think of the trousers?|They are a bit long.;The colour is ugly.;They are too short.;They are too expensive.|就是有点儿长: it's just that they're a bit long.
+L|A:你会游泳吗？B:不会，我想让哥哥教我。|Who will teach him to swim?|His older brother;His father;A teacher;A friend|让哥哥教我: ask my older brother to teach me.
+# 3
+G|请＿门关上。|把;被;让;给了|把 moves the object in front of the verb.
+G|我的自行车＿弟弟骑走了。|被;把;比;跟|被 marks who did it in a passive sentence.
+G|他一边听音乐＿跑步。|一边;一起;一样;一直|一边...一边... describes doing two things at once.
+G|天气越来＿冷了。|越;更;最;还|越来越 means "more and more".
+G|只要努力，＿能学好。|就;才;却;还|只要...就... means "as long as..., then...".
+G|我刚回家，电话＿响了。|就;才;再;最|就 shows that it happened right after.
+G|他昨天十二点＿睡觉。|才;就;都;也|才 says it was later than expected.
+G|你先做完作业，＿看电视。|再;又;最;还|先...再... gives the order of two actions.
+G|这个问题＿简单了，谁都会。|太;真;最;比|太...了 means "too" or "so".
+G|除了星期天，他每天＿上班。|都;才;却;最|除了...都... means "every... except...".
+G|我听＿懂他说的话。|不;没;别;无|Verb + 不 + result says you can't manage it.
+G|如果明天不下雨，我们＿去爬山。|就;才;还是;又|如果...就... is "if..., then...".
+V|请把你的名字写在＿上。|黑板;客人;节日;街道|黑板 is the blackboard.
+V|他对中国历史很＿。|感兴趣;着急;方便;年轻|对...感兴趣 means to be interested in.
+V|我的护照不见了，我很＿。|着急;满意;干净;聪明|着急 is worried, anxious.
+V|离开办公室的时候别忘了＿灯。|关;换;借;画|关灯 is to turn off the light.
+V|经过努力，他的成绩＿了很多。|提高;迟到;打扫;结婚|提高成绩 is to improve one's results.
+V|姐姐在银行工作，她的＿都很热情。|同事;邻居家;节目;筷子|同事 are people you work with.
+R|小王以前住在公司附近，走路五分钟就能到。现在他搬家了，新房子离公司很远，但是周围很安静，还有一个大公园，所以他觉得很满意。|小王为什么喜欢新房子？|周围很安静;离公司近;房子很便宜;走路五分钟|周围很安静，还有一个大公园.
+R|通知：图书馆这个星期六要检查电梯，上午不开门，下午两点以后可以进来。需要还书的同学可以星期天再来。|图书馆星期六什么时候开门？|下午两点以后;上午;晚上八点;一天都不开|上午不开门，下午两点以后可以进来.
+R|很多人觉得学汉语很难，特别是写汉字。其实，如果每天练习一点儿，慢慢就会发现汉字很有意思。最重要的是坚持。|说话人觉得学汉语什么最重要？|坚持;聪明;写得快;买词典|最重要的是坚持: what matters most is keeping at it.
+R|昨天晚上我把手机放在桌子上，今天早上怎么也找不到。后来妈妈告诉我，是弟弟拿去玩儿游戏了。|手机在谁那儿？|弟弟;妈妈;说话人;爸爸|是弟弟拿去玩儿游戏了.
+L|A:喂，你到哪儿了？电影马上就要开始了。B:我还在路上，你先进去吧，别等我了。|他们打算做什么？|看电影;吃晚饭;坐火车;开会|电影马上就要开始了.
+L|A:你的感冒好点儿了吗？B:好多了，但是还有点儿咳嗽。A:多喝热水，注意休息。|男的怎么了？|感冒了;头疼;发烧了;很忙|你的感冒好点儿了吗.
+L|A:这个行李箱太重了，你帮我一下。B:你带了什么？A:都是给家里人的礼物。|箱子里有什么？|礼物;书;衣服;水果|都是给家里人的礼物.
+L|A:周末去爬山怎么样？B:天气预报说周末有雨，我们去看展览吧。|他们周末可能做什么？|看展览;爬山;在家休息;去游泳|Rain is forecast, so B suggests 看展览, an exhibition.
+L|A:经理，会议改到什么时候了？B:改到星期四下午三点，还是在三楼会议室。|会议什么时候开？|星期四下午三点;星期三下午四点;星期四上午三点;星期三上午|改到星期四下午三点.
+# 4
+G|＿天气不好，比赛还是按时举行了。|尽管;不但;只要;因此|尽管...还是... means "even though..., still...".
+G|他不仅会说汉语，＿会说日语。|而且;但是;然而;否则|不仅...而且... means "not only..., but also...".
+G|你最好早点儿出发，＿会迟到的。|否则;因此;不过;于是|否则 means "otherwise".
+G|无论多忙，他＿坚持锻炼。|都;才;就;但|无论...都... means "no matter how...".
+G|既然你已经决定了，我＿支持你。|就;才;却;还|既然...就... means "since..., then...".
+G|＿天气原因，航班被取消了。|由于;尽管;即使;无论|由于 gives the cause: because of the weather.
+G|这件事由他＿。|负责;同意;愿意;成功|由 + person + verb says who is responsible for doing it.
+G|这家店的菜＿好吃，还很便宜。|不仅;尽管;即使;由于|不仅...还... means "not only..., also...".
+G|即使失败了，＿不要放弃。|也;才;却;所以|即使...也... means "even if..., still...".
+G|他连一口饭＿没吃就走了。|都;才;就;还|连...都... stresses an extreme case: not even one bite.
+G|我差＿忘了今天是你的生日。|点儿;一些;很多;得多|差点儿 means "almost".
+V|这个计划需要经理的＿。|同意;温度;皮肤;味道|同意 is agreement, approval.
+V|他说话很＿，大家都喜欢听。|幽默;严重;湿润;免费|幽默 is humorous.
+V|请大家＿安静，考试马上开始。|保持;保护;减少;扔掉|保持安静 is to keep quiet.
+V|我把密码忘了，需要重新＿一个。|申请;翻译;打折;赢|申请 is to apply for.
+V|这次活动的＿非常好。|效果;脾气;地址;胳膊|效果 is the effect or result.
+R|很多人习惯边吃饭边看手机。医生提醒，这样不但影响消化，而且容易吃得过多。吃饭时最好放下手机，慢慢享受食物的味道。|医生建议吃饭时怎么做？|放下手机;吃得快一点儿;少吃蔬菜;多看新闻|吃饭时最好放下手机.
+R|小张大学毕业后没有马上找工作，而是花了一年时间到各地旅行。他说，这段经历让他更清楚自己想要什么样的生活。|小张毕业后做了什么？|旅行;读研究生;开公司;找工作|花了一年时间到各地旅行.
+R|本店为感谢新老顾客，本月所有衣服打八折，买满五百元还可以免费办理会员卡。活动到三十一号结束。|怎样可以免费办会员卡？|买满五百元;买一件衣服;三十一号以后来;介绍新顾客|买满五百元还可以免费办理会员卡.
+R|真正的朋友不一定天天联系，但是当你遇到困难时，他会第一时间出现在你身边。|这段话主要说什么？|什么是真正的朋友;怎样联系朋友;怎样交新朋友;朋友很难找|The passage describes what a true friend is.
+L|A:这份材料你打印了吗？B:打印机坏了，正在修，下午应该能用。|材料为什么还没打印？|打印机坏了;没有纸了;他忘了;材料没写完|打印机坏了，正在修.
+L|A:你怎么突然想换工作？B:现在的工作收入不错，可是经常出差，没时间陪孩子。|他为什么想换工作？|没时间陪孩子;收入太低;离家太远;不喜欢同事|经常出差，没时间陪孩子.
+L|A:飞机要推迟两个小时起飞，怎么办？B:别着急，我们先去吃点儿东西吧。|他们最可能在哪儿？|机场;医院;学校;饭店|The flight is delayed, so they are at the airport.
+L|A:听说你参加了普通话比赛，结果怎么样？B:得了第二名，我自己都没想到。|他得了第几名？|第二名;第一名;第三名;最后一名|得了第二名.
+# 5
+G|他宁可自己吃亏，＿不愿意麻烦别人。|也;就;才;所以|宁可...也不... means "would rather... than...".
+G|与其在家等消息，＿主动打电话问问。|不如;宁可;而且;何况|与其 A 不如 B means "rather than A, better B".
+G|＿你怎么解释，他都不相信。|不管;尽管;即使;既然|不管...都... means "no matter...".
+G|这部电影＿精彩了，我看了三遍。|太;挺;非常;十分|Only 太 pairs with 了 here.
+G|他一向很准时，今天＿迟到了。|居然;果然;仍然;依然|居然 marks surprise. 果然 would mean "as expected".
+G|幸亏你提醒我，＿我就忘了。|不然;因而;从而;进而|不然 means "otherwise".
+G|＿时间的推移，人们渐渐忘记了这件事。|随着;按照;根据;凭着|随着 + change means "as... goes on".
+G|这个房间＿他们来说有点儿小。|对;在;由;向|对...来说 means "for..., as far as... is concerned".
+G|他的病已经好得＿了。|差不多;不得了;要命;多|好得差不多了 means "nearly recovered".
+V|公司决定＿一批新员工。|招聘;承受;违反;欣赏|招聘 is to recruit.
+V|遇到问题要冷静＿，不要冲动。|分析;装修;浇水;缩短|分析 is to analyse.
+V|这座建筑具有很高的历史＿。|价值;价格;利息;程序|历史价值 is historical value.
+V|他对工作一直很＿，从不马虎。|认真;热闹;模糊;光滑|认真 is conscientious, the opposite of 马虎.
+V|这项规定从下个月开始＿。|实行;形成;实现;想象|实行 is to put a rule into effect. 实现 is to realise a goal.
+R|有研究发现，每天午睡二十分钟左右可以提高下午的工作效率，但如果睡得太久，醒来后反而会觉得更疲劳。因此，午睡时间并不是越长越好。|关于午睡，下面哪项正确？|时间不宜过长;越长越好;会降低效率;每天至少一小时|午睡时间并不是越长越好.
+R|过去，人们买东西必须带现金；如今，一部手机就能解决大部分支付问题。不过，一些老年人仍然不习惯这种方式，社会应该给他们更多的耐心和帮助。|作者认为应该怎样对待老年人？|多一些耐心和帮助;要求他们用手机;不再使用现金;让他们少买东西|社会应该给他们更多的耐心和帮助.
+R|一位画家画了一幅画，请路人指出不满意的地方，结果画上到处都是记号。第二天，他请大家标出最精彩的地方，结果同样到处都是记号。|这个故事告诉我们什么？|人们的看法各不相同;画家水平很差;不要相信路人;画画需要坚持|The same painting got both criticism and praise everywhere.
+L|A:这套房子采光好，交通也方便，就是租金有点儿高。B:您要是签两年的合同，租金可以再商量。|女的对房子哪方面不太满意？|租金;交通;采光;面积|就是租金有点儿高.
+L|A:你的论文写得怎么样了？B:资料都收集好了，结构也定了，就差动笔了。|论文现在到哪一步了？|还没开始写;已经写完了;正在修改;还没找资料|就差动笔了: all that's left is to start writing.
+L|A:电脑又死机了，我刚写的报告还没保存呢！B:别急，软件一般会自动备份，重启以后看看。|男的建议怎么做？|重启后查看备份;重新写报告;买新电脑;找人修理|软件一般会自动备份，重启以后看看.
+L|A:你为什么没买那台相机？B:功能是挺全的，可我只是偶尔拍拍照，没必要买那么专业的。|他为什么没买相机？|觉得没有必要;价格太贵;功能太少;质量不好|没必要买那么专业的.
+# 6
+G|＿他再三道歉，对方仍不肯原谅他。|尽管;倘若;以致;以免|尽管...仍... means "although..., still...".
+G|他工作过于劳累，＿病倒了。|以致;以便;以免;何况|以致 introduces a bad result.
+G|请提前做好准备，＿临时手忙脚乱。|以免;以便;以致;进而|以免 means "so as to avoid".
+G|＿有天大的困难，我们也要克服。|哪怕;既然;由于;因为|哪怕...也... means "even if...".
+G|这件事非你去＿。|不可;不了;不能;不得|非...不可 means "it absolutely must be...".
+G|他何尝＿想回家，只是工作太忙。|不;别;很;未免|何尝不 is rhetorical: of course he wants to.
+G|成功固然可喜，失败＿不必灰心。|也;才;又;再|固然...也... admits one point, then adds another.
+G|任务＿艰巨，我们越要团结。|越是;更加;比较;十分|越是...越... means "the more..., the more...".
+V|这个消息很快就在网上＿开来。|传播;传授;转移;转让|传播 is to spread. 传授 is to pass on knowledge.
+V|双方经过多次＿，终于达成了协议。|谈判;谈话;判断;审判|谈判 is negotiation, which leads to an agreement, 协议.
+V|他的发言＿了大家的强烈反响。|引起;导致;造成;遭到|引起反响 is the fixed pairing. 导致 and 造成 take bad results.
+V|面对突发情况，他表现得十分＿。|镇定;稳定;固定;肯定|镇定 is calm, used of people. 稳定 is stable, used of situations.
+V|保护环境是每个公民应尽的＿。|义务;权力;任命;待遇|应尽的义务 is a duty one ought to carry out.
+R|城市里的共享单车方便了人们的出行，但随意停放的现象也给管理带来了不小的挑战。专家指出，解决这一问题不能只靠企业，还需要政府的规划以及每位使用者的自觉。|专家认为怎样才能解决问题？|各方共同努力;取消共享单车;只靠企业管理;提高使用价格|Companies, the government and users all have a part.
+R|古人说“读万卷书，行万里路”，强调的是知识与实践相结合。只读书而不走出去，容易脱离现实；只行走而不思考，则难以有真正的收获。|这段话强调了什么？|理论要与实践结合;旅行比读书重要;读书越多越好;应该少出门|强调的是知识与实践相结合.
+R|近年来，越来越多的年轻人选择回到家乡创业。他们把新技术带到农村，利用网络销售当地特产，不仅增加了自己的收入，也带动了村民就业。|年轻人回乡创业带来了什么？|增加了村民的就业机会;农村人口减少;特产价格下降;城市收入降低|也带动了村民就业.
+L|A:这次展览的规模比去年大多了，光参展企业就有三百多家。B:是啊，不过观众太多，好多展台根本挤不进去。|男的觉得展览怎么样？|人太多了;规模太小;企业太少;没有意思|观众太多，好多展台根本挤不进去.
+L|A:听说你辞职了？那么好的待遇，多可惜啊！B:待遇固然重要，可我更想做自己真正感兴趣的事。|男的为什么辞职？|想做感兴趣的事;待遇不好;和老板吵架;要去留学|我更想做自己真正感兴趣的事.
+L|A:新系统上线以后，客户的投诉明显减少了。B:这多亏了测试团队，提前发现了不少隐患。|投诉为什么减少了？|测试发现了隐患;客户变少了;系统关闭了;价格下降了|多亏了测试团队，提前发现了不少隐患.
+# 7-9
+G|他的话＿，却让在场的人深受启发。|虽寥寥数语;因寥寥数语;即寥寥数语;且寥寥数语|虽...却... contrasts: only a few words, yet inspiring.
+G|事已至此，你＿责备他呢？|又何必;又何尝;何况;何曾|又何必 means "why bother", since it's already done.
+G|若非亲眼所见，我＿不敢相信。|简直;索性;未必;不妨|简直不敢相信 means "could hardly believe".
+G|此举＿能解决眼前的问题，长远来看却后患无穷。|固然;倘若;以免;何尝|固然...却... grants one point and then turns.
+G|他身为负责人，对此事＿一无所知，实在说不过去。|竟;便;尚且;才|竟 shows it is shocking that he knows nothing.
+V|这项发明在科学史上具有＿的意义。|划时代;一次性;半途而废;走过场|划时代 means epoch-making.
+V|面对质疑，他＿，用事实作出了回应。|不卑不亢;不三不四;不知所措;不劳而获|不卑不亢 is neither humble nor arrogant.
+V|两家公司的实力＿，胜负难料。|不相上下;此起彼伏;南辕北辙;无微不至|不相上下 means evenly matched.
+V|做学问要脚踏实地，切忌＿。|急于求成;精益求精;循序渐进;持之以恒|急于求成 is to be impatient for success. The others are good habits.
+V|这部小说把人物刻画得＿。|栩栩如生;津津有味;络绎不绝;滔滔不绝|栩栩如生 means true to life.
+R|人工智能的迅速发展引发了人们对就业前景的担忧。然而纵观历史，每一次技术革命在淘汰部分岗位的同时，也催生了大量新的职业。与其担心被机器取代，不如思考如何培养机器难以具备的能力，例如创造力与同理心。|作者的主要观点是什么？|应培养机器难以具备的能力;技术革命只会减少岗位;人工智能不值得发展;人类终将被机器取代|与其担心被机器取代，不如思考如何培养机器难以具备的能力.
+R|“留白”是中国传统绘画的重要手法。画家有意在纸上留下空白，看似无物，却给观者留出想象的余地。这种“以无胜有”的理念，也渗透到了园林、书法乃至人际交往之中。|“留白”的作用是什么？|给人想象的空间;节省颜料;缩短作画时间;说明画作没有完成|给观者留出想象的余地.
+R|信息爆炸的时代，我们接触的内容越多，深入思考的时间反而越少。算法不断推送我们感兴趣的东西，久而久之，视野便在不知不觉中变得狭窄。|作者担心什么？|视野变得狭窄;信息不够多;算法不够准确;人们不感兴趣|视野便在不知不觉中变得狭窄.
+L|A:这份方案数据翔实，论证也严密，可惜对风险的估计过于乐观。B:您说得对，我回去把应急预案补充进去。|方案的不足是什么？|低估了风险;数据不准确;论证不严密;篇幅太长|对风险的估计过于乐观.
+L|A:如今传统手工艺面临失传，您为什么还要坚持？B:手艺一旦断了，再想捡起来就难了。只要还有一个人愿意学，我就会教下去。|男的是什么态度？|决心传承手艺;打算放弃;觉得赚钱最重要;不愿意教别人|只要还有一个人愿意学，我就会教下去.
+L|A:大家都说这笔投资稳赚不赔，你怎么反倒犹豫了？B:天下没有免费的午餐，回报越高，风险往往越大。|男的为什么犹豫？|担心风险大;没有钱投资;回报太低;不相信朋友|回报越高，风险往往越大.

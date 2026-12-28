@@ -1,4 +1,5 @@
 tools/src/
+mandarin/tools/src
 __pycache__/
 *.pyc
 .env*

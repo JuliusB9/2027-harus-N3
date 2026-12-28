@@ -1,0 +1,653 @@
+# word|pinyin (only to pick or fix a reading)|meaning. These replace the dictionary's own wording.
+吧|ba|let's..., I suppose (softens a sentence)
+包子||steamed stuffed bun
+本||(counts books), root
+边||side, edge
+便宜|piányi|cheap
+不||not, no
+不客气||you're welcome
+不要||don't, not want
+菜||dish, vegetable
+茶||tea
+唱||to sing
+车||car, vehicle
+穿||to wear, to put on
+打电话||to make a phone call
+大家||everyone
+的|de|'s, of (shows possession)
+第|dì|(makes "first", "second"...)
+点||o'clock, a little, dot
+店||shop
+都|dōu|all, both
+读||to read (aloud)
+对||right, correct
+对不起||I'm sorry
+多||many, much
+多少|duōshao|how many?, how much?
+二||two
+饭||meal, cooked rice
+非常||very, extremely
+分|fēn|minute, cent, point
+高兴||happy, glad
+歌||song
+个|gè|(general counting word)
+给|gěi|to give, for
+工作||work, job, to work
+还|hái|still, also
+好|hǎo|good
+号||date, number
+喝|hē|to drink
+和|hé|and, with
+很||very
+后||behind, after
+回||to return
+会|huì|can, to know how to, will
+几|jǐ|how many?, a few
+见||to see, to meet
+件||(counts clothes and matters)
+叫||to be called, to call
+今天||today
+觉得||to think, to feel
+开||to open, to drive, to turn on
+看|kàn|to look, to watch, to read
+看病||to see a doctor
+课||class, lesson
+口||mouth
+块||yuan (spoken), piece
+来||to come
+了|le|(shows something is done or has changed)
+里|lǐ|in, inside
+两||two (when counting things)
+零||zero
+吗|ma|(makes a yes-no question)
+卖||to sell
+忙||busy
+猫||cat
+没有||not have, there isn't, didn't
+妹妹||younger sister
+们||(makes people plural: 我们)
+米饭||cooked rice
+那|nà|that
+那边|nàbiān|over there
+那里|nàlǐ|there
+呢|ne|and...?, what about...?
+能|néng|can, to be able to
+年|nián|year
+女||female, woman
+女士||Ms, lady
+牛奶||milk
+起床||to get up
+前||front, before
+请||please, to invite
+请问||excuse me, may I ask
+去||to go
+热||hot
+日||day, sun
+上||on, up, last
+上班||to go to work
+上课||to go to class
+上学||to go to school
+少|shǎo|few, little
+什么||what?
+时候||time, moment
+时间||time
+是||to be (am, is, are)
+书||book
+水||water
+睡||to sleep
+睡觉||to sleep
+说|shuō|to speak, to say
+岁||years old
+他||he, him
+它||it
+它们||they, them (things)
+她||she, her
+他们||they, them
+她们||they, them (women)
+太||too, extremely
+天||day, sky
+听|tīng|to listen
+同学||classmate
+外||outside, foreign
+外边||outside
+玩||to play, to have fun
+晚||late, evening
+晚上||evening, night
+喂|wèi|hello (on the phone), hey
+下||under, down, next
+下班||to finish work
+下课||to finish class
+下午||afternoon
+先生||Mr, sir, husband
+想||to want to, to think, to miss
+小||small, little
+些||some, a few
+谢谢||thank you
+新||new
+星期||week
+星期日|xīngqīrì|Sunday
+星期天|xīngqītiān|Sunday
+要|yào|to want, will, need to
+也||also, too
+一||one
+一点儿||a little, a bit
+有||to have, there is
+有的||some
+有点儿||a little (too)
+元||yuan (Chinese money)
+月||month, moon
+再||again, then
+在||at, in, to be doing
+早||early, good morning
+早上||morning
+怎么||how?
+怎么样||how is it?
+找||to look for
+这||this
+正在||in the middle of doing
+只|zhǐ|only
+中文||Chinese language
+住||to live, to stay
+字||character, letter
+坐||to sit, to travel by
+做||to do, to make
+啊|a|(shows feeling at the end of a sentence)
+爱好||hobby
+白色||white
+绿茶||green tea
+班||class, shift
+包||bag, to wrap
+比||than, to compare
+别||don't, other
+不错||not bad, pretty good
+不好意思||sorry, embarrassed
+车站||station, bus stop
+出||to go out
+次||time (once, twice)
+从||from
+打||to hit, to play, to call
+打车||to take a taxi
+打开||to open, to turn on
+地|de|(turns a word into "-ly")
+地铁||subway, metro
+得|de|(links a verb to how it is done)
+等||to wait
+动||to move
+跟||with, to follow
+过|guo|(have done before)
+过来||to come over
+过去||past, to go over
+还是||or, still
+红色||red
+花||flower, to spend
+后面||behind, back
+画||to draw, picture
+间||(counts rooms), between
+进||to enter
+酒店||hotel
+就||just, then, right away
+开学||school starts
+考||to take a test
+可能||maybe, possible
+快||fast, soon
+快要||about to
+累|lèi|tired
+离||away from
+楼||building, floor
+旅游||to travel, trip
+面||noodles, face
+名||name, (counts people)
+那么||so, in that case
+奶奶||grandma (father's mother)
+鸟||bird
+跑步||to run, to jog
+起来|qǐlái|to get up, to start to
+前面||front, ahead
+让||to let, to make
+上来||to come up
+上面||on top, above
+上网||to go online
+时||time, hour
+事情||matter, thing
+手||hand
+送||to give as a gift, to deliver
+疼||to hurt, sore
+题||question, problem
+条||(counts long thin things)
+头||head
+完||to finish
+往||towards
+位||(counts people politely)
+洗||to wash
+洗手间||toilet, bathroom
+下来||to come down
+小时候||childhood, when I was little
+姓||surname
+颜色||colour
+药||medicine
+一起||together
+意思||meaning
+游||to swim, to travel
+右||right side
+左||left side
+左边||left side
+右边||right side
+运动||exercise, sport
+站||to stand, station
+长|cháng|long
+这么||so, this way
+着|zhe|(shows something is ongoing)
+正||just, right now
+周||week
+准备||to prepare, to plan to
+阿姨||aunt, auntie
+矮||short (not tall)
+爱人||husband or wife
+把||(moves the object before the verb)
+班级||class (in school)
+半天||half a day, a long time
+北||north
+北方||the north
+被||by (makes a passive sentence)
+比较||rather, to compare
+遍||(counts times through)
+才||only then, only just
+草地||lawn, grass
+层||floor, layer
+查||to check, to look up
+差||bad, short of
+常||often
+冰||ice
+带||to bring, to take along
+大人||adult
+当然||of course
+丢||to lose, to throw
+东||east
+段||section, period
+锻炼||to exercise, to work out
+对话||dialogue
+饿||hungry
+耳朵||ear
+发||to send, to give out
+放学||school lets out
+封||(counts letters), to seal
+该||should
+感冒||to catch a cold, a cold
+干|gàn|to do
+刚||just now
+关||to close, to turn off
+关机||to turn off (a phone or computer)
+海||sea
+好多||many, a lot
+后天||the day after tomorrow
+黄色||yellow
+或||or
+或者||or
+极||extremely
+急||urgent, in a hurry
+记||to remember, to write down
+季||season
+角||corner, 0.1 yuan
+脚||foot
+接||to pick up, to receive
+节||section, festival
+斤||half a kilo
+久||for a long time
+旧||old, used
+卡||card
+开机||to turn on (a phone or computer)
+开心||happy
+看来||it seems
+可||can, but
+渴||thirsty
+刻||quarter of an hour, to carve
+蓝||blue
+聊||to chat
+聊天儿||to chat
+毛||hair, 0.1 yuan (spoken)
+明白||to understand, clear
+难过||sad
+努力||to try hard, hard-working
+挺||quite, very
+树||tree
+双||pair, double
+水平||level, standard
+四季||the four seasons
+起||to rise, to get up
+市||city
+室||room
+试||to try
+瘦||thin
+叔叔||uncle
+外地||another part of the country
+外卖||takeaway, food delivery
+北京|Běijīng|Beijing
+为|wèi|for
+白酒||Chinese liquor
+份||portion, (counts copies and jobs)
+琴||stringed instrument
+摄氏度|shèshìdù|degrees Celsius
+体检||health check
+大厦||tall building
+纪录||record (best result)
+甲||first (of a ranking), shell, nail
+乙||second (of a ranking)
+丙||third (of a ranking)
+丁||fourth (of a ranking)
+似的||as if, like
+呀||ah, oh
+在乎||to care about
+啦||(了 + 啊, shows excitement)
+雷||thunder
+师父||master, teacher
+哇||wow
+下功夫||to put in effort
+与其||rather than
+转交||to pass on, to hand over
+串门||to drop in on someone
+纯朴||simple and honest
+此致||yours sincerely (in letters)
+得意扬扬||very pleased with oneself
+耳熟能详||heard so often you know it by heart
+抚恤||to comfort and compensate a victim's family
+急功近利||eager for quick results
+较量||to compete, to measure strength
+啰唆||long-winded, wordy
+萝卜||radish
+朦胧||dim, hazy
+无可厚非||not to be blamed too much
+喜怒哀乐||joy, anger, sorrow and delight
+效仿||to imitate
+矣||(ends a sentence in classical Chinese)
+抑扬顿挫||rising and falling in tone
+张灯结彩||decorated with lanterns and streamers
+做证||to testify
+做主||to decide, to be in charge
+啥||what (informal)
+咋||how, why (informal)
+贤惠||kind and capable (of a wife)
+元宵节|Yuánxiāojié|Lantern Festival
+干吗||why?, what for?
+老头儿||old man
+火暴||fiery, very popular
+儒家|Rújiā|Confucianism
+水灵灵||fresh and bright
+四合院||courtyard house
+玩儿||to play, to have fun
+没||not, not have
+爸||dad
+妈||mum
+哥||older brother
+姐||older sister
+弟||younger brother
+妹||younger sister
+小姐||Miss, young lady
+同志||comrade
+胸||chest
+熨||to iron
+翼||wing
+短||short
+风||wind
+借||to borrow, to lend
+句||sentence
+马||horse
+骑||to ride
+收||to receive, to put away
+先||first
+信||letter, to believe
+行|xíng|OK, to go
+牙||tooth
+用||to use
+越||the more...
+园||garden, park
+张||(counts flat things), to open
+照||to take (a photo), to shine
+中||middle, in
+种|zhǒng|kind, type
+子||(noun ending)
+总||always, total
+棒||great, stick
+背|bèi|back, to learn by heart
+表||watch, form
+并||and, (not) at all
+步||step
+部||part, (counts films)
+擦||to wipe, to rub
+厂||factory
+场|chǎng|(counts events), field
+城||city, city wall
+存||to save, to deposit
+答|dá|to answer
+待|dāi|to stay
+戴||to wear (glasses, hats)
+弹|tán|to play (piano, guitar)
+当|dāng|to work as, when
+刀||knife
+倒|dào|to pour, upside down
+道||road, way, (counts questions and dishes)
+底||bottom, end
+掉||to fall, to drop
+订||to book, to order
+定||to decide, fixed
+顿||(counts meals)
+幅||(counts pictures)
+赶||to hurry, to catch up
+感||to feel, sense
+光||light, only
+既||since, both
+假|jiǎ|fake, false
+将||will, (moves the object before the verb)
+交||to hand in, to pay
+举||to lift, to raise
+聚||to get together
+棵||(counts trees and plants)
+克||gram
+空|kōng|empty
+困||sleepy, stuck
+辣||spicy
+俩||two people, both
+连||even, to connect
+列||to list, row
+另||another
+落|luò|to fall
+末||end
+嗯|èn|mm, yes
+弄||to do, to handle
+牌||playing card, brand, sign
+篇||(counts articles)
+片||(counts slices), film
+期||period, issue
+气||air, gas, anger
+巧||clever, by chance
+取||to take, to pick up
+缺||to lack
+熟||ripe, cooked, familiar
+数|shǔ|to count
+死||to die
+算||to count, to calculate
+汤||soup
+躺||to lie down
+趟||(counts trips)
+闻||to smell, to hear
+咸||salty
+响||to ring, loud
+项||(counts items)
+修||to repair
+血|xuè|blood
+演||to act, to perform
+已||already
+由||by, from
+约||to arrange to meet, about
+云||cloud
+者||person who...
+整||whole, exactly
+之||of (formal), it
+指||finger, to point at
+重|zhòng|heavy
+祝||to wish
+转|zhuǎn|to turn, to transfer
+装||to install, to pack, to pretend
+准||accurate, to allow
+座||seat, (counts mountains and buildings)
+安||peaceful, to install
+白||white
+便|biàn|then, just (formal)
+饼||flat round cake
+产||to produce
+朝|cháo|towards, dynasty
+炒||to stir-fry
+称|chēng|to call, to weigh
+冲|chōng|to rush, to rinse, to flush
+丑||ugly
+处|chù|place, department
+代||to replace, generation
+淡||light, bland
+挡||to block
+登||to climb, to log on
+调|tiáo|to adjust, to mix
+冻||to freeze
+洞||hole, cave
+堵||to block, jammed
+度||degree
+躲||to hide, to dodge
+朵||(counts flowers and clouds)
+反||opposite, to reverse
+方||square, side
+盖||lid, to cover
+根||root, (counts long thin things)
+怪||strange, to blame
+滚||to roll
+哈||ha
+含||to contain
+合||to close, to suit
+红||red
+划|huá|to row, to scratch
+挥||to wave
+架||shelf, (counts planes)
+剪||to cut with scissors
+浇||to water, to pour
+较||rather, compared with
+结|jié|to tie, knot
+届||(counts yearly events)
+捐||to donate
+靠||to lean on, to rely on
+颗||(counts small round things)
+领||to lead, collar
+录||to record
+念||to read aloud, to study
+派||to send (someone), group
+配||to match, to go with
+批||(counts batches), to approve
+匹||(counts horses)
+拼||to put together, to spell
+平||flat, level
+齐||neat, all present
+浅||shallow, light (colour)
+抢||to grab, to rob
+亲||to kiss, parent
+青||green, blue
+权||right, power
+绕||to go around
+扇|shàn|fan, (counts doors)
+赏||to enjoy, to reward
+胜||to win
+束||bunch
+摔||to fall over, to break by dropping
+顺||smooth, along
+套||set, cover
+挑|tiāo|to choose
+团||group, ball
+退||to go back, to return
+系|xì|department, to tie
+闲||free, not busy
+糟||terrible, bad luck
+占||to occupy, to take up
+阵||a while, a burst
+挣|zhèng|to earn
+支||(counts pens and songs), to support
+摆||to place, to arrange
+败||to lose, to be defeated
+版||edition, version
+编||to edit, to weave, to make up
+播||to broadcast, to sow
+成||to become, to succeed
+串||string, (counts skewers)
+呆|dāi|to stay, dull
+吊||to hang
+栋||(counts buildings)
+番||(counts times), kind
+犯||to commit (a crime or mistake)
+公||public, male (animals)
+宫||palace
+解||to untie, to solve
+科||subject, department
+酷||cool
+理||reason, to tidy, to pay attention to
+泡||to soak, bubble
+泼||to splash
+清||clear
+塞|sāi|to stuff in, to plug
+盛|chéng|to fill (a bowl), to hold
+属||to belong to
+艘||(counts ships)
+透||thorough, to pass through
+望||to look, to hope
+显||to show, obvious
+晕|yūn|dizzy
+扎|zhā|to prick, to tie
+株||(counts plants)
+足||enough, foot
+冬||winter
+橙||orange
+畔||side, bank
+袋||bag
+觉||to feel, sleep
+话||speech, words
+作||to do, to write
+挨|ái|to suffer, to be close to
+秤||scale (for weighing)
+幢|zhuàng|(counts buildings)
+佛|fó|Buddha
+仇|chóu|hatred, enemy
+乖||well-behaved
+故||reason, old
+股||share, (counts streams and smells)
+哄|hǒng|to coax, to humour
+界||world, boundary
+经||to pass through, scripture
+精||refined, essence
+敬||to respect, to offer politely
+壳|ké|shell
+倔|juè|stubborn, gruff
+良||good
+麻||numb, hemp
+码||number, code
+枚||(counts coins and medals)
+闷|mēn|stuffy
+亩||Chinese acre (667 square metres)
+腔||cavity, accent
+任||to appoint, no matter
+爽||refreshing, feeling great
+丝||silk, thread
+俗||custom, vulgar
+素||plain, vegetarian
+塌||to collapse
+席||seat, banquet
+消||to disappear, to use up
+销||to sell, to cancel
+玄||mysterious
+熏||to smoke
+亦||also (formal)
+溢||to overflow
+枣||date (fruit)
+专柜||sales counter
+低碳||low-carbon
+模特儿||fashion model
+掰||to break apart by hand
+环节||link, step in a process
+起到||to play (a role)
+大大||greatly
+老婆||wife
+基地||base
+大妈||aunt, older woman
+木头||wood, log

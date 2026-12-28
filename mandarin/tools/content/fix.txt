@@ -1,0 +1,147 @@
+# word|pinyin, for words and names in our own sentences that the lists lack or group badly
+李|Lǐ
+小李|Xiǎo Lǐ
+小王|Xiǎo Wáng
+小张|Xiǎo Zhāng
+李明|Lǐ Míng
+王经理|Wáng jīnglǐ
+王老师|Wáng lǎoshī
+李先生|Lǐ xiānsheng
+姓张|xìng Zhāng
+上海|Shànghǎi
+北京|Běijīng
+火车站|huǒchēzhàn
+地铁站|dìtiězhàn
+警察局|jǐngchájú
+会议室|huìyìshì
+朋友圈|péngyouquān
+表情包|biǎoqíngbāo
+登机牌|dēngjīpái
+截止日期|jiézhǐ rìqī
+行李箱|xínglixiāng
+点赞|diǎnzàn
+扫码|sǎomǎ
+换钱|huànqián
+没事儿|méishìr
+牛肉面|niúròumiàn
+无线网|wúxiànwǎng
+打包|dǎbāo
+退房|tuìfáng
+打几折|dǎ jǐ zhé
+打八折|dǎ bā zhé
+受不了|shòubuliǎo
+听不懂|tīng bù dǒng
+听懂|tīngdǒng
+重新|chóngxīn
+用例|yònglì
+测试用例|cèshì yònglì
+后端|hòuduān
+前端|qiánduān
+调试|tiáoshì
+云计算|yúnjìsuàn
+数组|shùzǔ
+缓存|huǎncún
+日志|rìzhì
+回归|huíguī
+重启|chóngqǐ
+死机|sǐjī
+早日|zǎorì
+敬礼|jìnglǐ
+打回去|dǎ huíqù
+写下来|xiě xiàlái
+星期一|xīngqīyī
+星期二|xīngqī'èr
+星期三|xīngqīsān
+星期四|xīngqīsì
+星期五|xīngqīwǔ
+星期六|xīngqīliù
+有志者|yǒuzhìzhě
+事|shì
+千里之行|qiānlǐ zhī xíng
+始于足下|shǐyú zúxià
+水滴石穿|shuǐdīshíchuān
+不负|bù fù
+有心人|yǒuxīnrén
+无难事|wú nánshì
+学到老|xué dào lǎo
+活到老|huó dào lǎo
+天天向上|tiāntiān xiàngshàng
+好好|hǎohǎo
+累死|lèi sǐ
+想家|xiǎngjiā
+好梦|hǎo mèng
+好笑|hǎoxiào
+对花生|duì huāshēng
+过敏|guòmǐn
+牛油果|niúyóuguǒ
+豆浆|dòujiāng
+菠萝|bōluó
+榴莲|liúlián
+这个|zhège
+那个|nàge
+哪个|nǎge
+这次|zhè cì
+点儿|diǎnr
+有空|yǒukòng
+早点儿|zǎo diǎnr
+每天|měitiān
+市中心|shì zhōngxīn
+说一遍|shuō yī biàn
+猪肉|zhūròu
+鸡肉|jīròu
+牛肉|niúròu
+退货|tuìhuò
+十分钟|shí fēnzhōng
+口渴|kǒukě
+说的话|shuō de huà
+他的话|tā de huà
+都会|dōu huì
+先进去|xiān jìnqù
+过多|guò duō
+已至此|yǐ zhì cǐ
+脚踏实地|jiǎotàshídì
+不卑不亢|bùbēibùkàng
+算法|suànfǎ
+推送|tuīsòng
+翔实|xiángshí
+预案|yù'àn
+手工艺|shǒugōngyì
+刻画|kèhuà
+栩栩如生|xǔxǔrúshēng
+代码|dàimǎ
+接口|jiēkǒu
+页面|yèmiàn
+报价|bàojià
+运费|yùnfèi
+转接|zhuǎnjiē
+静音|jìngyīn
+上线|shàngxiàn
+熟能生巧|shúnéngshēngqiǎo
+今晚|jīnwǎn
+村民|cūnmín
+展台|zhǎntái
+采光|cǎiguāng
+动笔|dòngbǐ
+单车|dānchē
+何尝|hécháng
+可喜|kěxǐ
+寥寥数语|liáoliáoshǔyǔ
+手忙脚乱|shǒumángjiǎoluàn
+一个人|yī gè rén
+身为|shēnwéi
+下个月|xià gè yuè
+病倒|bìngdǎo
+再说一遍|zài shuō yī biàn
+催生|cuīshēng
+人际|rénjì
+观者|guānzhě
+使用者|shǐyòngzhě
+不能|bù néng
+在家|zài jiā
+久而久之|jiǔ'érjiǔzhī
+同理心|tónglǐxīn
+创造力|chuàngzàolì
+结合|jiéhé
+年轻人|niánqīngrén
+会员卡|huìyuánkǎ
+现实|xiànshí

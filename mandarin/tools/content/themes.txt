@@ -1,0 +1,339 @@
+# food|Everyday|Food
+米饭|cooked rice
+面条|noodles
+饺子|dumplings
+包子|steamed stuffed bun
+炒饭|fried rice
+火锅|hotpot
+豆腐|tofu
+鸡蛋|egg
+鸡肉|chicken
+牛肉|beef
+猪肉|pork
+羊肉|lamb
+鱼|fish
+虾|prawn
+蔬菜|vegetables
+汤|soup
+面包|bread
+蛋糕|cake
+糖|sugar, sweets
+盐|salt
+辣椒|chilli
+酱油|soy sauce
+# fruit|Everyday|Fruit
+苹果|apple
+香蕉|banana
+橙子|orange
+西瓜|watermelon
+葡萄|grapes
+草莓|strawberry
+芒果|mango
+梨|pear
+桃子|peach
+菠萝|pineapple
+榴莲|durian
+椰子|coconut
+柠檬|lemon
+木瓜|papaya
+# drinks|Everyday|Drinks
+水|water
+热水|hot water
+茶|tea
+绿茶|green tea
+奶茶|milk tea
+咖啡|coffee
+牛奶|milk
+果汁|fruit juice
+可乐|cola
+啤酒|beer
+冰块|ice cube
+豆浆|soy milk
+# animals|Everyday|Animals
+狗|dog
+猫|cat
+熊猫|panda
+鸟|bird
+马|horse
+牛|cow
+羊|sheep
+猪|pig
+鸡|chicken
+兔子|rabbit
+老虎|tiger
+猴子|monkey
+大象|elephant
+蛇|snake
+龙|dragon
+老鼠|mouse
+# nature|Everyday|Nature and weather
+太阳|sun
+月亮|moon
+星星|star
+天空|sky
+山|mountain
+河|river
+海|sea
+树|tree
+花|flower
+雨|rain
+雪|snow
+风|wind
+云|cloud
+晴天|sunny day
+阴天|cloudy day
+春天|spring
+夏天|summer
+秋天|autumn
+冬天|winter
+# home|Everyday|At home
+家|home
+房间|room
+厨房|kitchen
+卧室|bedroom
+客厅|living room
+洗手间|toilet, bathroom
+门|door
+窗户|window
+桌子|table
+椅子|chair
+床|bed
+灯|light
+冰箱|fridge
+洗衣机|washing machine
+空调|air conditioner
+电视|television
+钥匙|key
+毛巾|towel
+# places|Everyday|Places
+学校|school
+医院|hospital
+银行|bank
+超市|supermarket
+商店|shop
+饭馆|restaurant
+公园|park
+图书馆|library
+机场|airport
+火车站|train station
+地铁站|metro station
+酒店|hotel
+电影院|cinema
+邮局|post office
+药店|pharmacy
+警察局|police station
+# people|Everyday|People and family
+爸爸|father
+妈妈|mother
+哥哥|older brother
+姐姐|older sister
+弟弟|younger brother
+妹妹|younger sister
+爷爷|grandfather (father's side)
+奶奶|grandmother (father's side)
+丈夫|husband
+妻子|wife
+儿子|son
+女儿|daughter
+朋友|friend
+老师|teacher
+医生|doctor
+邻居|neighbour
+# body|Everyday|Body and health
+头|head
+眼睛|eye
+耳朵|ear
+鼻子|nose
+嘴|mouth
+牙|tooth
+手|hand
+脚|foot
+肚子|belly
+背|back
+感冒|a cold
+发烧|to have a fever
+咳嗽|to cough
+药|medicine
+口罩|face mask
+# chat|Everyday|Chat words
+加油|go for it!, keep going!
+厉害|awesome, impressive
+真的|really
+当然|of course
+没问题|no problem
+可能|maybe
+随便|whatever, as you like
+哈哈|haha
+哎呀|oh dear!, oops!
+糟糕|oh no, terrible
+无聊|boring
+有趣|interesting, fun
+放心|don't worry, rest assured
+差不多|more or less, almost the same
+马上|right away
+其实|actually
+帅哥|handsome guy
+美女|beautiful woman (also a casual "miss")
+# online|Everyday|Online life
+手机|mobile phone
+电脑|computer
+上网|to go online
+网站|website
+微信|WeChat
+视频|video
+照片|photo
+密码|password
+账号|account
+下载|to download
+点赞|to like (a post)
+评论|comment
+直播|livestream
+外卖|food delivery
+扫码|to scan a QR code
+充电|to charge (a battery)
+表情包|sticker, meme
+朋友圈|Moments (WeChat feed)
+# travel|Everyday|Travel
+护照|passport
+签证|visa
+行李|luggage
+机票|plane ticket
+登机牌|boarding pass
+地图|map
+出租车|taxi
+公交车|bus
+高铁|high-speed train
+地铁|metro
+左边|left side
+右边|right side
+入口|entrance
+出口|exit
+导游|tour guide
+换钱|to change money
+# office|Work|Office
+公司|company
+办公室|office
+同事|colleague
+老板|boss
+经理|manager
+员工|employee
+部门|department
+会议|meeting
+会议室|meeting room
+文件|document, file
+合同|contract
+工资|salary
+加班|to work overtime
+出差|to go on a business trip
+请假|to ask for leave
+辞职|to resign
+截止日期|deadline
+打印|to print
+# corporate|Work|Corporate talk
+客户|client
+项目|project
+计划|plan
+目标|goal
+预算|budget
+报告|report
+市场|market
+销售|sales
+利润|profit
+成本|cost
+合作|to cooperate
+谈判|negotiation
+投资|to invest
+竞争|competition
+策略|strategy
+效率|efficiency
+沟通|to communicate
+绩效|job performance
+培训|training
+反馈|feedback
+# meeting|Work|Meetings
+议程|agenda
+讨论|to discuss
+建议|suggestion
+意见|opinion
+同意|to agree
+反对|to be against
+决定|to decide
+负责|to be responsible for
+总结|to sum up
+记录|record, to take notes
+主持|to chair, to host
+发言|to speak (in a meeting)
+共享屏幕|to share the screen
+静音|mute
+推迟|to postpone
+取消|to cancel
+# qa|Work|QA and testing
+测试|test, to test
+测试用例|test case
+测试计划|test plan
+漏洞|bug, loophole
+缺陷|defect
+错误|error
+重现|to reproduce
+步骤|step
+预期结果|expected result
+实际结果|actual result
+回归测试|regression testing
+自动化测试|automated testing
+手动测试|manual testing
+性能测试|performance testing
+压力测试|stress testing
+验收测试|acceptance testing
+严重程度|severity
+优先级|priority
+通过|to pass
+失败|to fail
+修复|to fix
+验证|to verify
+# dev|Work|Programming
+代码|code
+程序|program
+程序员|programmer
+软件|software
+硬件|hardware
+函数|function
+变量|variable
+循环|loop
+数组|array
+对象|object
+接口|API, interface
+框架|framework
+算法|algorithm
+数据|data
+数据库|database
+前端|front end
+后端|back end
+调试|to debug
+编译|to compile
+注释|comment (in code)
+版本|version
+分支|branch
+合并|to merge
+提交|to commit, to submit
+# infra|Work|Systems and security
+服务器|server
+网络|network
+系统|system
+部署|to deploy
+上线|to go live
+升级|to upgrade
+备份|backup
+恢复|to restore
+缓存|cache
+日志|log
+监控|to monitor
+故障|failure, outage
+云计算|cloud computing
+防火墙|firewall
+加密|to encrypt
+权限|permission
+用户|user
+用户名|user name
+登录|to log in
+病毒|virus
+人工智能|artificial intelligence

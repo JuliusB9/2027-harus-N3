@@ -1,0 +1,291 @@
+# character|meaning shown in lessons, where the word lists or the dictionary fit badly
+什|what (in 什么)
+么|(ending in 什么, 怎么, 那么)
+现|now, to appear
+知|to know
+道|road, way
+候|to wait; time (in 时候)
+工|work
+怎|how (in 怎么)
+喜|to like, happy
+欢|happy
+今|now, this (in 今天)
+觉|to feel; sleep (jiào)
+常|often
+孩|child
+公|public
+司|to manage (in 公司, company)
+朋|friend
+友|friend
+学|to study, to learn
+校|school
+识|to know
+外|outside
+晚|late, evening
+影|shadow, film (in 电影)
+昨|yesterday
+生|to be born, life, raw
+医|medicine, to heal
+歌|song
+视|to look at
+午|noon
+习|to practise, habit
+老|old
+师|teacher, master
+机|machine
+漂|pretty (in 漂亮); to float (piāo)
+亮|bright
+兴|excited (in 高兴)
+息|to rest; news (in 消息)
+房|house, room
+样|kind, way, appearance
+衣|clothes
+服|clothes; to serve
+气|air, gas, anger
+同|same
+期|period, term
+苹|apple (in 苹果)
+果|fruit, result
+火|fire
+便|convenient; then
+宜|suitable (in 便宜, cheap)
+奶|milk
+商|business
+鸡|chicken
+蛋|egg
+系|department; to be related
+零|zero
+桌|table
+面|face, noodles, side
+椅|chair
+杯|cup, glass
+文|writing, language, culture
+饺|dumpling
+汉|Chinese (language, people)
+语|language
+客|guest
+因|because, cause
+所|place; so (in 所以)
+希|to hope (in 希望)
+诉|to tell
+情|feeling, situation
+头|head
+准|accurate, to prepare (in 准备)
+备|to prepare
+虽|although
+然|so, like that
+球|ball
+乐|happy; music (yuè)
+体|body
+楼|building, floor
+介|between, to introduce (in 介绍)
+绍|to introduce (in 介绍)
+睛|eye (in 眼睛)
+意|meaning, idea
+思|to think
+运|to transport; luck
+妻|wife
+丈|husband (in 丈夫)
+夫|husband, man
+咖|coffee (in 咖啡)
+啡|coffee (in 咖啡)
+旁|side
+色|colour
+颜|colour (in 颜色), face
+游|to swim, to travel
+踢|to kick
+舒|comfortable
+黑|black
+旅|to travel
+铁|iron
+爷|grandfather
+篮|basket
+泳|to swim
+裤|trousers
+舞|dance
+馆|public building
+需|to need
+世|world, generation
+界|boundary, world
+须|must; beard
+其|its, that
+心|heart
+担|to carry, to bear
+解|to untie, to solve
+参|to join, to take part
+者|person who does something
+求|to ask for, to seek
+相|each other
+助|to help
+努|to make an effort
+特|special
+难|difficult
+注|to pay attention, to pour
+讲|to speak, to explain
+戏|play, drama
+终|end, finally
+突|sudden
+容|to hold; appearance
+易|easy; to exchange
+辆|(counts vehicles)
+简|simple
+务|affairs, duty
+愿|to be willing, wish
+音|sound
+坚|firm, hard
+持|to hold on
+楚|clear (in 清楚)
+般|sort, kind (in 一般)
+历|history, to experience
+史|history
+汽|steam (in 汽车, car)
+议|to discuss
+健|healthy
+康|healthy (in 健康)
+乎|(ending in 几乎, almost)
+附|near, attached
+脚|foot
+环|ring, surroundings
+境|border, surroundings
+惯|used to
+化|to change, -ise
+咱|we (you and I)
+害|harm; to be afraid (in 害怕)
+概|roughly (in 大概)
+礼|gift, courtesy
+趣|interest
+绩|achievement
+聪|clever
+言|speech, words
+阳|sun, bright
+适|suitable
+园|garden, park
+育|to raise, to educate
+角|corner, horn, 0.1 yuan
+净|clean
+业|business, industry
+啤|beer (in 啤酒)
+糕|cake
+邻|neighbour
+居|to live, to reside
+耳|ear
+饮|drink
+料|material
+叔|uncle
+澡|bath
+冒|to give off; a cold (in 感冒)
+锻|to forge; to exercise (in 锻炼)
+炼|to refine
+拍|to pat, to take a photo
+沙|sand
+梯|ladder, stairs
+箱|box
+黄|yellow
+阿|(before names and family words)
+姨|aunt
+假|fake; holiday (jià)
+脏|dirty
+李|plum; a common surname; luggage (in 行李)
+衬|lining (in 衬衫, shirt)
+衫|shirt
+宾|guest
+香|fragrant
+伞|umbrella
+秋|autumn
+盘|plate
+瓜|melon
+矿|mineral, mine
+典|classic, reference book
+熊|bear
+谁|who
+日|day, sun
+死|to die
+母|mother
+士|soldier, scholar
+计|to count, plan
+划|to plan; to row (huá)
+况|situation
+究|to study, to look into (in 研究)
+研|to research
+供|to supply
+社|society
+释|to explain
+负|to carry, to be responsible
+论|to discuss, theory
+讨|to discuss (in 讨论)
+址|address, site
+际|border, between
+验|to test, to check
+济|to help (in 经济, economy)
+估|to estimate
+符|to match, symbol
+府|government office
+括|to include (in 包括)
+恢|to recover (in 恢复)
+媒|medium, go-between
+副|deputy, vice-
+测|to measure, to test
+络|net (in 网络, network)
+宣|to announce
+创|to create
+绪|mood (in 情绪)
+施|to carry out
+形|shape
+凭|to rely on
+企|enterprise (in 企业)
+曲|song; bent (qū)
+维|to maintain
+素|plain, element
+咨|to consult
+寓|to live (in 公寓, flat)
+索|to search, rope
+俄|Russia
+伊|(used in names)
+尼|(used in names)
+竟|unexpectedly
+彩|colour
+令|order, to cause
+性|nature, sex, -ness
+优|excellent
+秀|excellent, elegant
+食|food, to eat
+垃|rubbish (in 垃圾)
+圾|rubbish (in 垃圾)
+切|to cut; all (in 一切)
+获|to gain
+庭|yard, family (in 家庭)
+严|strict
+律|law
+确|certain, true
+值|value, to be worth
+将|will, about to
+死|to die
+危|danger
+众|crowd
+职|job, duty
+济|to help (in 经济, economy)
+败|to lose, to fail
+允|to allow (in 允许)
+授|to teach, to award
+怀|to carry in the heart, bosom
+制|system, to make
+控|to control
+代|generation, to replace
+治|to govern, to treat
+冠|champion (in 冠军), crown
+状|condition, shape
+朝|towards; morning (zhāo)
+欧|Europe
+损|to damage
+遗|to leave behind
+触|to touch
+势|power, situation
+措|to arrange (in 措施, measures)
+模|model, pattern
+斯|(used in names)
+罗|(used in names), net
+性|nature, sex
+姑|aunt, girl
+娘|mother, young woman
+犬|dog (formal)
+川|river (short for 四川, Sichuan)

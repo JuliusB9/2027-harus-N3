@@ -1,0 +1,204 @@
+# greet|Everyday|Greetings
+你好！|Hello!
+早上好！|Good morning!
+晚上好！|Good evening!
+好久不见！|Long time no see!
+你最近怎么样？|How have you been?
+我很好，谢谢。你呢？|I'm fine, thanks. And you?
+你叫什么名字？|What's your name?
+很高兴认识你。|Nice to meet you.
+我是印度尼西亚人。|I'm Indonesian.
+你是哪国人？|Which country are you from?
+请多关照。|I look forward to working with you.
+明天见！|See you tomorrow!
+慢走！|Take care! (to someone leaving)
+不好意思，让你久等了。|Sorry to keep you waiting.
+# chat|Everyday|Casual chat
+你吃了吗？|Have you eaten? (a friendly hello)
+你在干什么呢？|What are you up to?
+真的吗？|Really?
+怎么了？|What's wrong?
+没事儿。|It's nothing. / No worries.
+随便。|Whatever you like.
+我也这么觉得。|I think so too.
+太好笑了！|That's hilarious!
+别开玩笑了。|Stop joking.
+原来是这样！|Oh, so that's how it is!
+我听不懂，你能再说一遍吗？|I don't understand. Can you say it again?
+请说慢一点儿。|Please speak a little slower.
+这个用中文怎么说？|How do you say this in Chinese?
+我的中文不太好。|My Chinese isn't very good.
+你说得真好！|You speak really well!
+周末你有空吗？|Are you free this weekend?
+我们一起去吧！|Let's go together!
+到了给我发微信。|Message me on WeChat when you get there.
+# feel|Everyday|Feelings
+我今天很开心。|I'm very happy today.
+我累死了。|I'm exhausted.
+别担心。|Don't worry.
+我有点儿紧张。|I'm a little nervous.
+你怎么生气了？|Why are you angry?
+我很想家。|I miss home.
+太可惜了！|What a pity!
+我受不了了！|I can't take it any more!
+加油，你可以的！|Go for it, you can do it!
+我为你感到骄傲。|I'm proud of you.
+没关系，慢慢来。|It's OK, take your time.
+# food|Everyday|Eating out
+请给我菜单。|Please give me the menu.
+你们有什么推荐的？|What do you recommend?
+我要一碗牛肉面。|I'd like a bowl of beef noodles.
+不要太辣。|Not too spicy, please.
+我不吃猪肉。|I don't eat pork.
+这个菜里有肉吗？|Is there meat in this dish?
+再来一杯茶。|Another cup of tea, please.
+服务员，买单！|Waiter, the bill please!
+这顿我请客。|This meal is on me.
+真好吃！|It's delicious!
+我吃饱了。|I'm full.
+可以打包吗？|Can I get this to go?
+少放点儿糖。|Less sugar, please.
+# shop|Everyday|Shopping
+这个多少钱？|How much is this?
+太贵了，便宜一点儿吧！|Too expensive. Can you make it cheaper?
+我可以试试吗？|Can I try it on?
+有大一点儿的吗？|Do you have a bigger one?
+我只是看看。|I'm just looking.
+我要这个。|I'll take this one.
+可以用手机支付吗？|Can I pay with my phone?
+请给我发票。|Please give me a receipt.
+这件衣服打几折？|What's the discount on this?
+我想退货。|I'd like to return this.
+还有别的颜色吗？|Do you have other colours?
+# travel|Everyday|Getting around
+请问，洗手间在哪儿？|Excuse me, where is the toilet?
+去火车站怎么走？|How do I get to the train station?
+一直走，然后左转。|Go straight, then turn left.
+离这儿远吗？|Is it far from here?
+要多长时间？|How long does it take?
+我要去机场。|I want to go to the airport.
+请在这里停车。|Please stop here.
+我迷路了。|I'm lost.
+这趟车到市中心吗？|Does this bus go to the city centre?
+我要一张去上海的票。|One ticket to Shanghai, please.
+飞机晚点了。|The flight is delayed.
+我订了一个房间。|I booked a room.
+请问几点退房？|What time is check-out?
+# daily|Everyday|Daily life
+现在几点了？|What time is it now?
+今天星期几？|What day is it today?
+我每天六点半起床。|I get up at half past six every day.
+外面下雨了，带把伞吧。|It's raining outside. Take an umbrella.
+今天天气真好。|The weather is really nice today.
+我先去洗澡。|I'll take a shower first.
+手机没电了。|My phone is out of battery.
+这里的无线网密码是什么？|What's the Wi-Fi password here?
+早点儿休息。|Get some rest early.
+晚安，好梦！|Good night, sweet dreams!
+我忘了带钥匙。|I forgot my keys.
+# health|Everyday|Health and help
+我不舒服。|I don't feel well.
+我头疼。|I have a headache.
+我发烧了。|I have a fever.
+我对花生过敏。|I'm allergic to peanuts.
+附近有药店吗？|Is there a pharmacy nearby?
+请帮我叫医生。|Please call a doctor for me.
+救命！|Help!
+这个药一天吃几次？|How many times a day do I take this medicine?
+多喝热水。|Drink more hot water.
+祝你早日康复！|Get well soon!
+# study|Everyday|Studying Chinese
+我在学中文。|I'm learning Chinese.
+这个字怎么读？|How do you read this character?
+这个词是什么意思？|What does this word mean?
+请帮我改一下错误。|Please help me correct my mistakes.
+我准备参加汉语水平考试。|I'm preparing for the HSK.
+声调很难，但是很重要。|Tones are hard, but they matter.
+我每天练习半个小时。|I practise half an hour every day.
+你能写下来吗？|Can you write it down?
+熟能生巧。|Practice makes perfect.
+# office|Work|At the office
+早，今天忙吗？|Morning. Busy today?
+我马上发给你。|I'll send it to you right away.
+请查收附件。|Please see the attachment.
+辛苦了！|Thanks for your hard work!
+这件事交给我吧。|Leave this to me.
+你能帮我一个忙吗？|Can you do me a favour?
+我今天要加班。|I have to work overtime today.
+我明天请假。|I'm taking tomorrow off.
+截止日期是星期五。|The deadline is Friday.
+我需要多一点儿时间。|I need a little more time.
+有问题随时找我。|Contact me any time if there's a problem.
+我先下班了，明天见。|I'm off now. See you tomorrow.
+# meeting|Work|Meetings
+会议几点开始？|What time does the meeting start?
+大家都到齐了吗？|Is everyone here?
+我们开始吧。|Let's begin.
+我来介绍一下今天的议题。|Let me introduce today's agenda.
+你能听到我的声音吗？|Can you hear me?
+你静音了。|You're on mute.
+我来共享屏幕。|I'll share my screen.
+我同意你的看法。|I agree with you.
+我有一个不同的意见。|I have a different opinion.
+这个问题我们下次再讨论。|Let's discuss this next time.
+谁来负责这个任务？|Who will be in charge of this task?
+我们总结一下。|Let's sum up.
+# qa|Work|QA and testing
+我发现了一个漏洞。|I found a bug.
+这个问题可以重现吗？|Can this issue be reproduced?
+请告诉我重现步骤。|Please tell me the steps to reproduce it.
+我正在写测试用例。|I'm writing test cases.
+所有测试都通过了。|All the tests passed.
+有三个测试失败了。|Three tests failed.
+这个漏洞已经修复了。|This bug has been fixed.
+请再测试一遍。|Please test it again.
+这是严重的问题，不能上线。|This is a serious issue. We can't release it.
+预期结果和实际结果不一样。|The expected result and the actual result differ.
+在我的电脑上没有问题。|It works on my machine.
+我们需要做回归测试。|We need to do regression testing.
+# dev|Work|IT and development
+代码已经提交了。|The code has been committed.
+请帮我审查代码。|Please review my code.
+服务器出故障了。|The server is down.
+我们今晚部署新版本。|We're deploying the new version tonight.
+数据库连接不上。|I can't connect to the database.
+请清除缓存，然后刷新页面。|Please clear the cache and refresh the page.
+密码错误，请重新输入。|Wrong password. Please enter it again.
+接口返回了错误。|The API returned an error.
+需求又改了。|The requirements changed again.
+这个功能还在开发中。|This feature is still in development.
+别忘了备份数据。|Don't forget to back up the data.
+系统正在升级。|The system is being upgraded.
+# email|Work|Email and phone
+尊敬的王经理：|Dear Manager Wang,
+感谢您的来信。|Thank you for your email.
+期待您的回复。|I look forward to your reply.
+如有问题，请与我联系。|If you have any questions, please contact me.
+此致敬礼！|Yours sincerely,
+喂，请问李先生在吗？|Hello, is Mr Li there?
+请稍等，我帮您转接。|One moment please, I'll put you through.
+他现在不在，您要留言吗？|He's not in. Would you like to leave a message?
+信号不好，我给你打回去。|The signal is bad. I'll call you back.
+抱歉回复晚了。|Sorry for the late reply.
+# interview|Work|Job interviews
+请先做个自我介绍。|Please introduce yourself first.
+我有两年的测试经验。|I have two years of testing experience.
+我大学学的是计算机。|I studied computer science at university.
+我对这个职位很感兴趣。|I'm very interested in this position.
+我的优点是细心。|My strength is that I'm careful.
+我正在努力提高我的中文水平。|I'm working hard to improve my Chinese.
+我喜欢和团队一起工作。|I like working with a team.
+我学东西很快。|I learn quickly.
+您还有什么问题吗？|Do you have any other questions?
+什么时候可以开始上班？|When can you start?
+期望的工资是多少？|What's your expected salary?
+# client|Work|Business and clients
+欢迎来到我们公司。|Welcome to our company.
+这是我的名片。|This is my business card.
+合作愉快！|Here's to a good partnership!
+我们可以谈谈价格吗？|Can we talk about the price?
+这个报价包括运费吗？|Does this quote include shipping?
+我们需要签合同。|We need to sign a contract.
+请给我们一点儿时间考虑。|Please give us some time to think about it.
+干杯！|Cheers!
+我们会尽快答复您。|We'll reply to you as soon as possible.
