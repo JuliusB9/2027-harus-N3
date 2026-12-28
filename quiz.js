@@ -179,7 +179,7 @@ function settle(ok, verdict, note = '', given = '') {
   const here = () => Q && card() === c && Q.phase !== 'ask', clip = c.q?.t === 'R' ? null : c.q ? c.q.a : it.a;
   let wait = c.cheer ? 700 : 480; clearTimeout(cheerTimer);
   if (S.set.sound && clip) { setTimeout(() => { if (here()) Q.kind === 'jlpt' ? play(c.q.a, c.q.s || c.q.q) : sayItem(it); }, wait); wait += clip[2] * 1000 + 350; }
-  if (S.set.sound && c.cheer) { cheerTimer = setTimeout(() => { if (here()) play(c.cheer.a, c.cheer.jp); }, wait); wait += c.cheer.a[2] * 1000; }
+  if (S.set.sound && c.cheer) { cheerTimer = setTimeout(() => { if (here()) play(c.cheer.a, c.cheer.jp, PRAISE); }, wait); wait += c.cheer.a[2] * 1000; }
   $('#live').textContent = `${verdict}. ${it ? it.ro : c.q.o[0]}${c.cheer ? `. ${c.cheer.n} in a row. ${c.cheer.en}` : ''}`;
   if (ok && !long && Q.mode !== 'write') autoNext = setTimeout(next, S.set.sound ? wait + (c.cheer ? 1200 : 500) : c.cheer ? 2800 : 1000);
   else $('#nextBtn')?.focus({ preventScroll: true });

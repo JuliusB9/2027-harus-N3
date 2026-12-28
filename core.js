@@ -198,24 +198,26 @@ const FRAME = 0.024, BYTES = 96, files = {};
 const findVoice = () => { try { voice = speechSynthesis.getVoices().find(v => /^ja/i.test(v.lang)) || null; } catch {} };
 findVoice(); try { speechSynthesis.addEventListener('voiceschanged', findVoice); } catch {}
 function audio() { ac ||= new (window.AudioContext || window.webkitAudioContext)(); if (ac.state !== 'running') ac.resume(); return ac; }
-// Phones only allow sound after a tap, so wake it on the first one. "playback" ignores the iPhone mute switch.
+// Phones only allow sound after a tap, so wake it on the first one. "ambient" follows the iPhone's silent
+// switch and leaves the learner's own music playing. Pages can't read or set the phone's volume.
 const sessionType = t => { try { navigator.audioSession.type = t; } catch {} };
-document.addEventListener('pointerdown', () => { sessionType('playback'); try { audio(); } catch {} }, { once: true });
+document.addEventListener('pointerdown', () => { sessionType('ambient'); try { audio(); } catch {} }, { once: true });
 const clipFile = f => files[f] ||= fetch(`audio/${f}.mp3`).then(r => { if (!r.ok) throw Error(f); return r.arrayBuffer(); }).catch(e => { delete files[f]; throw e; });
 const preload = list => uniq(list.filter(Boolean).map(a => a[0])).forEach(f => clipFile(f).catch(() => {}));
+const volume = (ctx, v) => { const g = ctx.createGain(); g.gain.value = v; g.connect(ctx.destination); return g; };
 function hush() { try { playing?.stop(); } catch {} playing = null; try { speechSynthesis.cancel(); } catch {} }
 function deviceSay(text) {
   if (!voice) return false;
   const u = new SpeechSynthesisUtterance(text); u.voice = voice; u.lang = 'ja-JP'; u.rate = 0.85; speechSynthesis.speak(u); return true;
 }
-async function play(a, text) {
+async function play(a, text, vol = 1) {
   hush();
   if (S.set.voice === 'device' && text && deviceSay(text)) return;
   if (!a) { if (text) deviceSay(text); return; }
   try {
     const ctx = audio(), [f, t, d] = a, buf = await clipFile(f), first = Math.max(0, Math.floor((t - 0.08) / FRAME));
     const clip = await ctx.decodeAudioData(buf.slice(first * BYTES, (first + Math.ceil((d + 0.3) / FRAME)) * BYTES));
-    const src = ctx.createBufferSource(); src.buffer = clip; src.connect(ctx.destination); src.start(); playing = src;
+    const src = ctx.createBufferSource(); src.buffer = clip; src.connect(volume(ctx, vol)); src.start(); playing = src;
   } catch { if (text) deviceSay(text); }
 }
 const sayItem = it => play(it.a, it.type === 'phrase' ? it.show : it.kana);
@@ -225,22 +227,24 @@ function beep(notes) {
     const ctx = audio();
     notes.forEach((f, i) => {
       const o = ctx.createOscillator(), g = ctx.createGain(), t = ctx.currentTime + i * 0.08;
-      o.type = 'triangle'; o.frequency.value = f; g.gain.setValueAtTime(0.09, t); g.gain.exponentialRampToValueAtTime(0.001, t + 0.16);
+      o.type = 'triangle'; o.frequency.value = f; g.gain.setValueAtTime(0.05, t); g.gain.exponentialRampToValueAtTime(0.001, t + 0.16);
       o.connect(g).connect(ctx.destination); o.start(t); o.stop(t + 0.18);
     });
   } catch {}
 }
 // Right is a bright ping-pong, wrong is a low double buzz, as on Japanese quiz shows. A streak gets a little run.
+// They sit well under the speaking voice, so they never jump out at the volume the phone is set to.
+const SOFT = 0.25, PRAISE = 0.6;
 const CHIMES = { ok: [[1319, 0, 0.35], [1047, 0.17, 0.55]], no: [[185, 0, 0.13], [185, 0.19, 0.34]], streak: [[784, 0, 0.3], [988, 0.09, 0.3], [1175, 0.18, 0.3], [1568, 0.27, 0.7]] };
 function chime(kind) {
   if (!S.set.sound) return;
   try {
-    const ctx = audio(), low = kind === 'no', t0 = ctx.currentTime + 0.02;
+    const ctx = audio(), low = kind === 'no', t0 = ctx.currentTime + 0.02, out = volume(ctx, low ? SOFT * 1.6 : SOFT);
     for (const [f, at, len] of CHIMES[kind]) for (const [k, loud] of low ? [[1, 0.2], [1.02, 0.14]] : [[1, 0.26], [2, 0.09], [3, 0.03]]) {
       const o = ctx.createOscillator(), g = ctx.createGain(), t = t0 + at; o.type = low ? 'square' : 'sine'; o.frequency.value = f * k;
       g.gain.setValueAtTime(0.0001, t); g.gain.linearRampToValueAtTime(loud * (low ? 0.6 : 1), t + 0.008);
       if (low) g.gain.setValueAtTime(loud * 0.6, t + len - 0.05); g.gain.exponentialRampToValueAtTime(0.0005, t + len);
-      o.connect(g).connect(ctx.destination); o.start(t); o.stop(t + len + 0.02);
+      o.connect(g).connect(out); o.start(t); o.stop(t + len + 0.02);
     }
   } catch {}
 }

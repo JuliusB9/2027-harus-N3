@@ -34,7 +34,7 @@ function renderPractice() {
   $('#scriptField').hidden = p !== 'kana'; $('#dirField').hidden = s.mode !== 'pick';
   $('#hintField').hidden = p === 'kana' || s.mode !== 'write'; $('#furiField').hidden = !((p === 'word' || p === 'phrase') && ['pick', 'speak'].includes(s.mode));
   $('#voiceField').hidden = !voice;
-  $('#modeNote').textContent = { listen: 'You hear it, then choose what it was.', speak: 'You see it, say it out loud, and your phone checks it.' }[s.mode] || '';
+  $('#modeNote').textContent = { listen: 'You hear it, then choose what it was. No sound? Turn the volume up and silent mode off.', speak: 'You see it, say it out loud, and your phone checks it.' }[s.mode] || '';
   renderPool(); renderStart();
 }
 function renderPool() {

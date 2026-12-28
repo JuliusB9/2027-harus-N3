@@ -69,7 +69,7 @@ function speakHtml(c) {
 /* ---------- listening ---------- */
 // iPhones keep the speaker and microphone apart, so playback is parked while we listen.
 const openEars = () => { hush(); sessionType('play-and-record'); try { ac?.suspend(); } catch {} };
-const closeEars = () => sessionType('playback');
+const closeEars = () => sessionType('ambient');
 function stopMic() { const m = mic; mic = null; if (m) m.drop(); }
 function startMic() {
   const c = card(), it = ITEMS[c.id], limit = it.type === 'phrase' ? 14 : 9, texts = new Set();
