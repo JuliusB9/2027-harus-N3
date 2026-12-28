@@ -1,0 +1,223 @@
+# greet|Greetings & introductions
+はじめまして。|Nice to meet you.
+よろしくお願いします。|I look forward to working with you.
+お名前は何ですか。|What is your name?
+私はインドネシアから来ました。|I'm from Indonesia.
+日本語を勉強しています。|I'm studying Japanese.
+日本語が少し話せます。|I can speak a little Japanese.
+お元気ですか。|How are you?
+おかげさまで元気です。|I'm well, thank you.
+お久しぶりです。|It's been a long time.
+お会いできてうれしいです。|I'm happy to meet you.
+どこに住んでいますか。|Where do you live?
+お仕事は何ですか。|What do you do for work?
+趣味は何ですか。|What are your hobbies?
+もう一度お願いします。|Once more, please.
+ゆっくり話してください。|Please speak slowly.
+すみません、わかりません。|Sorry, I don't understand.
+これは日本語で何と言いますか。|How do you say this in Japanese?
+また会いましょう。|Let's meet again.
+# casual|Casual chat
+元気？|How's it going?
+最近どう？|How have you been lately?
+何してるの？|What are you doing?
+今、ひま？|Are you free right now?
+昨日、何したの？|What did you do yesterday?
+もう食べた？|Have you eaten yet?
+お腹すいた。|I'm hungry.
+めっちゃ疲れた。|I'm super tired.
+ちょっと待って。|Wait a sec.
+今行くね。|I'm coming now.
+どう思う？|What do you think?
+なんでもいいよ。|Anything is fine.
+気にしないで。|Don't worry about it.
+もう寝るね。|I'm going to bed now.
+また明日ね。|See you tomorrow.
+気をつけてね。|Take care.
+それ、どこで買ったの？|Where did you buy that?
+日本語、上手だね。|Your Japanese is good.
+まだまだだよ。|I still have a long way to go.
+# react|Reactions
+本当に？|Really?
+うそでしょ。|You're kidding.
+なるほどね。|I see.
+そうなんだ。|Oh, is that so.
+いいね。|Sounds good.
+すごいね。|That's amazing!
+やったね。|You did it!
+おめでとう。|Congratulations!
+残念だったね。|That's too bad.
+大変だったね。|That must have been tough.
+信じられない。|I can't believe it.
+びっくりした。|That surprised me.
+よかったね。|I'm glad for you.
+それは無理だよ。|That's impossible.
+しょうがないね。|It can't be helped.
+# plans|Making plans
+今度、ご飯に行かない？|Want to grab a meal sometime?
+週末、空いてる？|Are you free this weekend?
+何時に会おうか。|What time shall we meet?
+駅の前で会おう。|Let's meet in front of the station.
+ごめん、その日は無理。|Sorry, I can't make it that day.
+来週ならいいよ。|Next week works for me.
+少し遅れるかも。|I might be a little late.
+もうすぐ着くよ。|I'll be there soon.
+先に行ってて。|Go on ahead.
+一緒に映画を見に行きませんか。|Would you like to go see a movie together?
+予定を確認してみるね。|I'll check my schedule.
+また今度にしよう。|Let's do it another time.
+楽しみにしてるね。|I'm looking forward to it.
+今日は楽しかった。|Today was fun.
+誘ってくれてありがとう。|Thanks for inviting me.
+# eat|Eating out & shopping
+二人です。|Two people, please.
+メニューをください。|Could I have the menu, please?
+おすすめは何ですか。|What do you recommend?
+これをください。|I'll take this, please.
+豚肉は入っていますか。|Does it contain pork?
+お酒は飲めません。|I can't drink alcohol.
+お水をもらえますか。|Could I have some water?
+お会計をお願いします。|The bill, please.
+別々に払えますか。|Can we pay separately?
+カードは使えますか。|Can I use a card?
+いくらですか。|How much is it?
+もう少し安いのはありますか。|Do you have a cheaper one?
+試着してもいいですか。|May I try it on?
+大きいサイズはありますか。|Do you have a larger size?
+袋はいりません。|I don't need a bag.
+見ているだけです。|I'm just looking.
+いただきます。|Said before eating.
+ごちそうさまでした。|Said after eating.
+# move|Getting around
+駅はどこですか。|Where is the station?
+トイレはどこですか。|Where is the toilet?
+この電車は東京に行きますか。|Does this train go to Tokyo?
+次の駅で降ります。|I get off at the next station.
+どこで乗り換えますか。|Where do I transfer?
+切符はどこで買えますか。|Where can I buy a ticket?
+ここから歩いて何分ですか。|How many minutes is it on foot from here?
+道に迷いました。|I'm lost.
+地図で見せてください。|Please show me on the map.
+ここで止めてください。|Please stop here.
+部屋を変えてもらえますか。|Could you change my room?
+荷物を預けてもいいですか。|May I leave my luggage?
+写真を撮ってもらえますか。|Could you take a photo for me?
+終電は何時ですか。|What time is the last train?
+# office|Everyday at the office
+おはようございます。|Good morning.
+お疲れ様です。|Thanks for your hard work. (greeting at work)
+お先に失礼します。|Excuse me for leaving before you.
+今、お時間よろしいですか。|Do you have a moment?
+少々お待ちください。|Please wait a moment.
+承知しました。|Understood. (polite)
+すぐに確認します。|I'll check right away.
+何かお手伝いしましょうか。|Shall I help you with something?
+教えていただけますか。|Could you teach me, please?
+ご協力ありがとうございます。|Thank you for your cooperation.
+申し訳ございません。|I am terribly sorry.
+今後、気をつけます。|I'll be careful from now on.
+明日、休みを取ってもよろしいですか。|May I take tomorrow off?
+体調が悪いので、早退してもいいですか。|I'm not feeling well, so may I leave early?
+電車が遅れているので、少し遅れます。|The train is delayed, so I'll be a little late.
+この仕事は私が担当します。|I'll be in charge of this work.
+今日中に終わらせます。|I'll finish it by the end of today.
+締め切りはいつですか。|When is the deadline?
+資料を送っていただけますか。|Could you send me the documents?
+# qa|QA & IT at work
+不具合を見つけました。|I found a defect.
+バグを報告します。|I'll report a bug.
+この問題は再現できますか。|Can you reproduce this problem?
+再現手順を教えてください。|Please tell me the steps to reproduce it.
+私の環境では再現しません。|It doesn't reproduce in my environment.
+テストは全部終わりました。|All the tests are finished.
+テストケースを作成しています。|I'm writing test cases.
+テスト結果を共有します。|I'll share the test results.
+二件のテストが失敗しました。|Two tests failed.
+原因を調べています。|I'm looking into the cause.
+原因がわかりました。|I found the cause.
+修正が終わったら、教えてください。|Please tell me when the fix is done.
+修正を確認しました。|I confirmed the fix.
+仕様書を確認してください。|Please check the specification.
+これは仕様ですか、それともバグですか。|Is this by design, or is it a bug?
+ボタンを押すと、エラーが出ます。|When I press the button, an error appears.
+画面が表示されません。|The screen doesn't display.
+ログインできません。|I can't log in.
+サーバーが止まっています。|The server is down.
+データを保存できませんでした。|The data could not be saved.
+リリースは来週の月曜日です。|The release is next Monday.
+この機能はまだテストしていません。|This feature hasn't been tested yet.
+優先度を決めましょう。|Let's decide the priority.
+テストを自動化したいです。|I want to automate the tests.
+# meeting|Meetings
+会議を始めましょう。|Let's start the meeting.
+資料の三ページをご覧ください。|Please look at page three of the handout.
+ご意見はありますか。|Do you have any opinions?
+質問してもよろしいでしょうか。|May I ask a question?
+もう少し詳しく説明していただけますか。|Could you explain in a little more detail?
+私はこの案に賛成です。|I agree with this proposal.
+申し訳ありませんが、反対です。|I'm sorry, but I disagree.
+それについては検討します。|We will consider that.
+進捗はいかがですか。|How is the progress?
+予定通り進んでいます。|It's going as planned.
+少し遅れています。|We're a little behind.
+問題が一つあります。|There is one problem.
+次の会議はいつにしましょうか。|When shall we have the next meeting?
+後ほどメールで共有します。|I'll share it by email later.
+声が聞こえますか。|Can you hear me?
+画面を共有します。|I'll share my screen.
+# email|Email & phone
+いつもお世話になっております。|Thank you for your continued support. (standard opening)
+お忙しいところ恐れ入ります。|I'm sorry to bother you when you're busy.
+ご連絡ありがとうございます。|Thank you for getting in touch.
+添付ファイルをご確認ください。|Please check the attached file.
+ご返信をお待ちしております。|I look forward to your reply.
+返信が遅くなり、申し訳ございません。|I apologize for the late reply.
+ただいま席を外しております。|They are away from their desk right now.
+折り返しお電話いたします。|I will call you back.
+お電話ありがとうございます。|Thank you for calling.
+伝言をお願いできますか。|Could I leave a message?
+お名前をもう一度お願いできますか。|Could I have your name once more?
+日程を変更していただけますか。|Could you change the date?
+# interview|Job interview
+本日はお時間をいただき、ありがとうございます。|Thank you for your time today.
+自己紹介をさせていただきます。|Let me introduce myself.
+前の会社では、品質保証を担当していました。|I was in charge of quality assurance at my previous company.
+三年間の経験があります。|I have three years of experience.
+私の強みは、最後まであきらめないことです。|My strength is that I never give up.
+私の弱みは、心配しすぎるところです。|My weakness is that I worry too much.
+御社で働きたいです。|I want to work at your company.
+御社の製品に興味があります。|I'm interested in your company's products.
+新しいことを学ぶのが好きです。|I like learning new things.
+チームで働くことが得意です。|I'm good at working in a team.
+日本語能力試験のN4に合格しました。|I passed JLPT N4.
+いつから働けますか。|When can you start working?
+来月から働けます。|I can start next month.
+残業はどのくらいありますか。|How much overtime is there?
+何か質問はありますか。|Do you have any questions?
+# opinion|Opinions & feelings
+私もそう思います。|I think so too.
+そうは思いません。|I don't think so.
+日本に行ってみたいです。|I'd like to try going to Japan.
+日本の文化が好きです。|I like Japanese culture.
+漢字は難しいけど、面白いです。|Kanji is difficult but interesting.
+もっと上手になりたいです。|I want to get better.
+頑張ってください。|Do your best.
+心配しないでください。|Please don't worry.
+ちょっと緊張しています。|I'm a little nervous.
+とても助かりました。|That was a great help.
+毎日少しずつ勉強しています。|I study a little every day.
+どちらでもいいです。|Either is fine.
+間違えてしまいました。|I made a mistake.
+# help|Help & emergencies
+助けてください。|Please help me.
+英語が話せる人はいますか。|Is there anyone who speaks English?
+気分が悪いです。|I feel sick.
+頭が痛いです。|I have a headache.
+熱があります。|I have a fever.
+病院に行きたいです。|I want to go to a hospital.
+救急車を呼んでください。|Please call an ambulance.
+警察を呼んでください。|Please call the police.
+財布をなくしました。|I lost my wallet.
+パスポートをなくしました。|I lost my passport.
+アレルギーがあります。|I have an allergy.
+大丈夫ですか。|Are you okay?

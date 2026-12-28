@@ -1,0 +1,260 @@
+木 A trunk in the middle with branches sweeping down on both sides, like a fir tree.
+山 Three peaks in a row, with the tallest in the middle.
+川 Three lines of water flowing between the banks.
+日 The sun in a box, with a thin cloud passing across the middle.
+月 A crescent moon with two thin clouds inside.
+火 A tall flame with a spark jumping off each side.
+水 Water falls straight down and splashes to both sides.
+土 A sprout growing from the ground. The bottom line is the ground, so it is the longest.
+石 A boulder (the box) that fell to the foot of a cliff.
+田 A rice field from above, split into four plots.
+雨 A cloud on top and four raindrops falling below it.
+竹 Twin bamboo stalks, each with a leaf at the top.
+人 A person walking. You can see both legs.
+口 A mouth, wide open.
+目 An eye turned on its side. The two inner lines are the edges of the iris.
+耳 An ear with the folds inside it.
+手 A palm with five fingers: one up, two left, two right.
+足 The box is the knee, and the long line at the bottom is the sole of the foot.
+女 A woman sitting gracefully with her arms open and legs crossed.
+子 A swaddled baby with a big head, arms out to be picked up.
+力 A bent arm showing off its muscle.
+心 A heart with beats jumping all around it.
+犬 大 (big) plus one dot. The dot is the dog's floppy ear.
+牛 A cow's head from the front. The first stroke, top left, is its horn.
+馬 The lines on top are the mane, and the four dots are galloping legs.
+鳥 A crest on the head, a wing in the middle, claws at the bottom.
+魚 A fish standing up: head on top, scales in the middle, tail fin below.
+虫 A beetle from above, with a line down the middle of its back.
+貝 A striped shell with two little feet sticking out.
+米 Grains of rice scattering in every direction from the stalk.
+車 A cart from above: the body in the middle, wheels at the top and bottom.
+門 Two gate doors facing each other.
+刀 A curved blade with the handle slanting to the left.
+糸 Twisted yarn on top, with three loose ends below.
+一 One line, one stick.
+二 Two lines. The lower one is longer.
+三 Three lines. The middle one is the shortest.
+四 A four-cornered window with two curtains inside.
+五 A digital 5 with its lines joined up.
+六 A person in a hat standing with legs apart.
+七 An upside-down 7, crossed in the middle.
+八 The two slopes of a volcano, spreading wider toward the bottom.
+九 Looks like 力 (power) with a leg bent outward: nine, one short of a full ten.
+十 A plus sign. Two crossed hands have ten fingers.
+百 一 (one) on top of 白 (white): one white note worth a hundred.
+千 十 (ten) wearing a tilted cap, promoted to a thousand.
+上 A flag standing above the ground line.
+下 The top line is the ground, and a carrot grows below it.
+中 An arrow straight through the middle of the target.
+大 A person with arms and legs stretched wide: "This big!"
+小 A person with arms held close, looking small.
+左 A hand holding 工 (a tool). The left hand steadies the ruler.
+右 A hand feeding 口 (a mouth). You eat with your right hand.
+入 The opening of a tent. Just walk in.
+出 A sprout pushing out of its pot.
+林 Two trees side by side make a grove.
+森 Three trees piled up make a deep forest.
+本 A tree with its root marked. The root is the origin, and books are the root of knowledge.
+休 A person leaning on a tree, taking a rest.
+明 The sun and the moon together. How bright!
+好 A mother and her child: pure love.
+男 The one putting his strength into the rice field.
+岩 A stone as big as a mountain.
+鳴 A mouth next to a bird: the bird is singing.
+東 The sun rising behind a tree, in the east.
+見 An eye with legs, walking around to look at things.
+町 A rice field next to a street post. That is where a town grows.
+安 A woman under her own roof, safe and calm.
+花 Grass (艹) that changes (化) into a flower.
+円 A bank counter window where you change your money into yen.
+天 A line above a big person (大): the sky over your head.
+白 A sun (日) with one ray escaping. The light is pure white.
+万 A person bowing after counting all the way to ten thousand.
+今 Everyone under one roof, looking at the clock right now.
+午 A cow (牛) without its horn poking out: it rests at noon.
+友 One hand reaching out to help another hand. That is a friend.
+父 Two crossed arms: a strict father saying no.
+北 Two people back to back, freezing in the north wind.
+半 A cow cut straight down the middle: half.
+外 In the evening (夕) you go outside to tell fortunes (卜).
+母 A mother's chest with two dots, feeding her baby.
+先 A person's legs (儿) running ahead of the cow. They are first.
+名 At dusk (夕) you can't see faces, so your mouth (口) calls a name.
+年 A person carrying the harvest home, once every year.
+気 Steam rising from rice (メ inside): energy in the air.
+毎 A mother (母) with a hat, doing the same job every day.
+行 A crossroads seen from above. Which way will you go?
+西 A bird sitting in its nest as the sun sets in the west.
+何 A person (亻) asking "is it possible?" (可). What?
+来 A tree with someone coming out from behind it.
+学 A child (子) under a roof with sparks of learning on top.
+金 Nuggets shining under a mountain-shaped roof: gold.
+国 A jewel (玉) guarded inside a border: a country.
+長 A person with long hair blowing in the wind.
+前 The moon and a knife below, trimming your bangs in front of the mirror.
+南 A tent with a cactus inside, somewhere hot in the south.
+後 Taking small steps with a thread tied to your leg, you fall behind.
+食 Under a roof, something good (良) is served. Eat!
+校 Trees (木) where people mix (交): the school yard.
+時 The temple (寺) bell rings by the sun (日) to tell the time.
+高 A tall tower with a window on each floor.
+間 Sunlight (日) shining through the space between the gates (門).
+話 Words (言) from your tongue (舌): speaking.
+電 Rain (雨) over a field with a lightning tail: electricity.
+聞 An ear (耳) pressed to the gate (門), listening.
+語 Five (五) mouths (口) saying words (言): a language.
+読 Words (言) that sell (売) are the ones people read.
+生 A plant pushing out of the soil: life.
+書 A hand holding a brush over paper: write.
+工 A steel I-beam at a building site: construction.
+夕 A crescent moon, still faint in the evening.
+文 A desk with crossed legs, where you write sentences.
+正 Stop (止) at the line (一). That is correct.
+立 A person standing firmly on the ground.
+元 Two lines above legs: back to where the runner started.
+公 Dividing (八) your private things (ム) makes them public.
+切 Seven (七) cuts with a sword (刀).
+少 Small (小) with one more slice taken off: only a little.
+方 A flag on a pole showing which direction to go.
+止 A foot planted on the ground. Stop.
+兄 A big mouth (口) on legs (儿): the bossy older brother.
+冬 Walking carefully over two drops of ice: winter.
+古 Ten (十) mouths (口) have passed the story down. It is old.
+台 A nose (ム) above a mouth (口): a face on a display stand.
+広 A nose (ム) under a big roof. There is so much wide space.
+用 A fence you use to keep things in place.
+世 Three tens joined up: thirty years is one generation of the world.
+主 A king (王) with a crown on top: the master.
+代 A person (亻) with a stake (弋), taking over from someone else.
+写 Under a cloth, like an old photographer copying the scene.
+去 Your nose (ム) follows the ground (土) as you leave.
+字 A child (子) under a roof, learning letters.
+早 The sun (日) just above the grass (十): it's early.
+赤 Earth (土) over fire turns glowing red.
+不 A bird flying up to the ceiling. It can not get out.
+仕 A person (亻) and a samurai (士): serving at work.
+会 People meet under one roof to talk (云).
+同 One mouth under one frame: everybody says the same thing.
+多 Evening (夕) after evening. That's many.
+考 An old person (耂) leaning on a cane, thinking.
+肉 Ribs hanging in a butcher's window: meat.
+自 An eye (目) with a mark above it. Point at your nose: myself.
+色 A person bending over a paint palette of colours.
+体 A person (亻) and their base (本): the body.
+作 A person (亻) with a saw, making something.
+図 A map in a frame, with an X marking the spot.
+売 A samurai (士) on legs, going door to door to sell.
+弟 A younger brother with a ribbon wound around his toy bow (弓).
+社 An altar (礻) on the ground (土). Companies grew around the shrine.
+言 Lines of sound coming out of a mouth (口): to say.
+走 Feet kicking off the ground (土): run.
+近 An axe (斤) coming down the road (辶). It's near!
+空 A hole (穴) in the roof made by construction (工). You see the empty sky.
+青 Plants over the moon (月): blue-green in the night light.
+音 Stand up (立) at sunrise (日) and hear the sounds.
+地 Soil (土) with a snake (也) in it: the ground.
+有 A hand holding meat (月): you have something.
+死 One evening (夕) a person falls (匕): death.
+京 A tall gate with a small (小) guard: the capital.
+夜 A person under a roof, with the moon (夕) out: night.
+妹 A woman (女) who is not yet (未) grown: younger sister.
+姉 A woman (女) who goes to the city (市): older sister.
+店 A fortune teller (占) under a roof: a shop.
+歩 Stop (止) a little (少), go a little: walking.
+画 A picture frame around a field (田).
+知 An arrow (矢) straight from the mouth (口): you know it.
+室 Under a roof, you arrive (至) in your room.
+思 A field (田) over your heart (心): what grows there is a thought.
+海 Water (氵) that is there every (毎) day: the sea.
+茶 Grass (艹), a person, and a tree (木): picking tea.
+以 A person using a tool: "by means of".
+夏 Your head (頁) is so hot that your legs drag: summer.
+家 A pig (豕) under the roof: an old farmhouse, a home.
+紙 Threads (糸) pressed flat with the family name (氏) on it: paper.
+通 A road (辶) used (用) to pass through: commute.
+強 A bow (弓) and a beetle (虫): small but strong.
+教 An adult with a stick beside a child (子): teach.
+理 A king (王) runs his village (里) with reason.
+週 A road (辶) that goes around (周) once: a week.
+黒 A village (里) after a fire (灬): burnt black.
+住 A person (亻) and the master (主) of the house: to live there.
+医 An arrow (矢) in a box. The doctor took it out.
+究 Going into a hole (穴) nine (九) times to research.
+者 An old man (耂) in the sun (日): a person.
+研 A stone (石) used to sharpen and polish: study hard.
+場 Ground (土) with the sun (日) rising over it: a place.
+朝 Sun (日) among the grass, moon (月) still up: morning.
+答 Bamboo (竹) slips that fit (合) the question: the answer.
+買 A net (罒) over shells (貝), the old money: buy.
+道 A neck (首) going down the road (辶): the way.
+楽 White (白) sparks on a tree (木): a festival, so much fun.
+事 A hand holding a pen through a list of things to do.
+使 A person (亻) and an official (吏): someone to use for the job.
+始 A woman (女) at the stand (台): the show begins.
+服 The moon (月) and a hand choosing clothes for the night.
+物 A cow (牛) and a flag (勿): a farmer's things.
+屋 A roof where you arrive (至): a shop or house.
+度 A roof, twenty (廿) and a hand (又): measuring degrees.
+待 Small steps (彳) at the temple (寺): waiting in line.
+持 A hand (扌) at the temple (寺), holding a candle.
+界 A field (田) with something between (介): a boundary, a world.
+発 Legs spread, ready to launch: departure.
+送 A road (辶) with someone waving: sending off.
+重 A thousand (千) villages (里) stacked up: heavy.
+起 Run (走) the moment you wake up: get up.
+院 A hill (阝) with a complete (完) building: an institution.
+終 The thread (糸) reaches winter (冬): the end of the year.
+習 Feathers (羽) over white (白): a chick learning to fly.
+転 A wheel (車) that spins like a cloud (云): roll over.
+運 An army (軍) on the road (辶), carrying everything.
+開 Two hands lifting the bar of the gate (門): open.
+集 Birds (隹) on top of a tree (木): they gather.
+飲 Food (飠) and a wide open mouth (欠): drink.
+業 A tall rack of tools: business.
+漢 Water (氵) and grass by the Han river: China, as in 漢字.
+歌 "Can, can!" (可可) with an open mouth (欠): singing.
+親 Standing (立) on a tree (木) to look (見) out for you: a parent.
+病 A sick bed (疒) and the third (丙) day in it: illness.
+別 A mouth (口), power (力) and a knife (刂): separate.
+注 Water (氵) poured by the master (主): pour carefully.
+洋 Water (氵) and sheep (羊): foam like wool on the ocean.
+特 A cow (牛) at the temple (寺): that's special.
+意 A sound (音) from the heart (心): what you mean.
+味 The mouth (口) that is not yet (未) satisfied: taste.
+勉 Escape (免) with effort (力): study to get out of trouble.
+旅 A flag (方) and people following it: a tour group.
+員 A mouth (口) over money (貝): a paid member of staff.
+動 Something heavy (重) needs power (力) to move.
+悪 A sub-standard (亜) heart (心): bad.
+族 Under one flag (方), with one arrow (矢): a tribe, a family.
+着 A sheep (羊) over your eye (目): wearing a wool sweater.
+野 A village (里) and beyond (予): open fields.
+風 A bug (虫) blown inside a sail: wind.
+新 Stand (立) by a tree (木) with an axe (斤): fresh, new wood.
+問 A mouth (口) at the gate (門): asking a question.
+銀 Metal (金) that isn't quite good (良): silver.
+題 A correct (是) page (頁): the title.
+館 A place to eat (飠) and an official (官): a public hall.
+駅 A horse (馬) and a measure (尺): the old horse stop, now a station.
+料 Rice (米) and a measuring scoop (斗): ingredients, a fee.
+映 Sun (日) and the centre (央) of the screen: to project.
+私 Grain (禾) and my nose (ム): this rice is mine.
+帰 A broom (帚) waiting at home: time to return.
+春 Three (三) people (人) out in the sun (日): spring.
+昼 A ruler (尺) over the sunrise (旦): the sun is high, daytime.
+秋 Grain (禾) the colour of fire (火): autumn.
+計 Say (言) up to ten (十): counting, a plan.
+建 A brush (聿) drawing the plan step by step (廴): build.
+英 Grass (艹) and the centre (央): a splendid flower, England.
+飯 Food (飠) you turn (反) over in the pan: a meal.
+曜 The sun (日) and flapping wings: the days fly by.
+品 Three boxes (口) stacked: goods.
+急 A heart (心) being chased: hurry.
+真 Ten (十) eyes (目) on a table agree: it's true.
+堂 A tall roof over the ground (土): a hall.
+試 Words (言) and a ceremony (式): a test.
+験 A horse (馬) being checked by everyone: trying it out.
+質 Two axes (斤) over money (貝): is the quality worth it?
+貸 Handing over (代) money (貝): lend.
+借 A person (亻) and the past (昔): I borrowed it long ago.

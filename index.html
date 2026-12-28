@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Daruma Kana</title>
+<meta name="claude:search" content="Japanese study app for hiragana, katakana, kanji, vocabulary and sentences, aimed at JLPT N5, N4 and N3. Flash cards you answer by choosing, typing, writing with a finger, listening or speaking aloud, with a Japanese voice. Kanji lessons turn pictures into characters, such as a tree into 木. Has romaji tests, JLPT-style grammar, reading and listening questions, office, QA and IT vocabulary, and a study plan counting down to JLPT N4 in July 2027. A red daruma doll on yellow gets its second eye when you score well.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffc91f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Klee+One:wght@600&family=Zen+Maru+Gothic:wght@500;700;900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <clipPath id="body-clip"><path d="M120 8C190 8 232 62 232 128c0 58-34 96-60 104H68C42 224 8 186 8 128 8 62 50 8 120 8Z"/></clipPath>
+    <symbol id="i-sound" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4Z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-mute" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4Z" fill="currentColor"/><path d="m16.5 9.500 5 5m0-5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><rect x="8.500" y="2.500" width="7" height="12" rx="3.500" fill="currentColor"/><path d="M5 11.500a7 7 0 0 0 14 0M12 18.500V22" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round"/></symbol>
+  </defs>
+</svg>
+
+<p id="loading">Loading lessons...</p>
+
+<main id="practice" class="screen" hidden>
+  <section class="hero">
+    <header><h1>Daruma Kana</h1><button id="soundBtn" class="round" type="button"></button></header>
+    <button id="greetBtn" class="bubble" type="button"><b id="hiKana" lang="ja"></b><span id="hiEn"></span></button>
+    <div class="daruma" id="homeDaruma"></div>
+    <dl id="tally"></dl>
+  </section>
+  <section class="sheet">
+    <form id="setup">
+      <fieldset class="wide"><legend>Practise</legend><div class="seg" data-k="practice"></div></fieldset>
+      <fieldset class="wide"><legend>Answer by</legend><div class="seg" data-k="mode"></div><p class="note" id="modeNote"></p></fieldset>
+      <fieldset id="scriptField"><legend>Letters</legend><div class="seg" data-k="script"></div></fieldset>
+      <fieldset id="dirField"><legend>Question asks for</legend><div class="seg" data-k="dir"></div></fieldset>
+      <fieldset id="hintField"><legend>Hint</legend><div class="seg" data-k="hint"></div></fieldset>
+      <fieldset id="furiField"><legend>Reading above kanji</legend><div class="seg" data-k="furi"></div></fieldset>
+      <fieldset><legend>Cards per round</legend><div class="seg" data-k="count"></div></fieldset>
+      <fieldset id="voiceField"><legend>Voice</legend><div class="seg" data-k="voice"></div></fieldset>
+      <fieldset class="wide"><legend>Sets</legend><div class="quick" id="quick"></div><div id="pool"></div></fieldset>
+    </form>
+    <footer>
+      <p>Strokes: <a href="https://kanjivg.tagaini.net">KanjiVG</a> © Ulrich Apel, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Kanji data: <a href="https://www.edrdg.org/wiki/index.php/KANJIDIC_Project">KANJIDIC</a> © EDRDG, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. JLPT word lists: Jonathan Waller, <a href="https://www.tanos.co.uk/jlpt/">tanos.co.uk</a>, CC BY. Voice: HTS Voice Mei © Nagoya Institute of Technology and MMDAgent, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, computer generated. Lists were trimmed and split into sets.</p>
+      <button id="resetBtn" class="link" type="button">Erase my progress</button>
+      <claude-share></claude-share>
+    </footer>
+    <div class="startbar"><button id="startBtn" class="btn go" type="button"><b>Start</b><span id="startInfo"></span></button></div>
+  </section>
+</main>
+
+<main id="learn" class="screen page" hidden>
+  <h1>Learn</h1>
+  <section class="sheet">
+    <div class="seg" id="learnTabs"></div>
+    <div id="learnBody"></div>
+    <div id="tips" hidden>
+      <h3>Look at the picture first</h3>
+      <p>Many basic kanji started as drawings. See the thing, then the strokes: 木 is a tree with a trunk and branches, 山 is three mountain peaks. The Pictures sets show you each one.</p>
+      <h3>Break big kanji into small ones</h3>
+      <p>木 is a tree, 林 is two trees (a grove), 森 is three (a forest). Once you know the small parts, a new kanji is only a new combination.</p>
+      <h3>Make a story</h3>
+      <p>休 is a person 人 leaning on a tree 木, so it means rest. A strange story you made yourself is the hardest to forget, so write your own under each kanji.</p>
+      <h3>Learn readings inside words</h3>
+      <p>Most kanji have two kinds of reading. Kun is the Japanese one, common when a kanji stands alone: 山 is <i>yama</i>. On came from Chinese, common in compounds: 火山 is <i>kazan</i>. Learn the word and the reading comes with it.</p>
+      <h3>Write in the right order</h3>
+      <p>Top before bottom, left before right, horizontal before the vertical that crosses it, and close a box last.</p>
+      <h3>Say it, don't just see it</h3>
+      <p>Answer before you look. Use Speak and Listen as well as Choose, because hearing and saying a word are separate skills from recognising it.</p>
+      <h3>A little every day</h3>
+      <p>Come back tomorrow, then a few days later. Practice rounds bring back the cards you know least more often.</p>
+      <p class="note">The stories are memory aids. Some match the real history of a kanji, others are only there to help it stick.</p>
+    </div>
+  </section>
+</main>
+
+<main id="test" class="screen page" hidden>
+  <h1>Test</h1>
+  <section class="sheet two">
+    <div>
+      <h2>Reading &amp; speaking</h2>
+      <h3>What</h3><div class="seg wrap" id="testWhat"></div>
+      <h3>How you answer</h3><div class="seg" id="testHow"></div>
+      <h3>Level</h3><div class="seg" id="testLevel"></div>
+      <h3>Questions</h3><div class="seg" id="testCount"></div>
+      <p class="note" id="testNote"></p>
+      <button type="button" class="btn go" id="testBtn"><b>Start test</b><span id="testInfo"></span></button>
+    </div>
+    <div>
+      <h2>JLPT practice</h2>
+      <div class="seg" id="jlptTabs"></div>
+      <div id="jlptList"></div>
+      <p class="note">These questions were written for this app in the JLPT style. They are not official past papers.</p>
+    </div>
+  </section>
+</main>
+
+<main id="plan" class="screen page" hidden>
+  <h1>Plan</h1>
+  <p id="countdown"></p>
+  <section class="sheet two">
+    <div>
+      <h2>Today</h2><p class="note" id="todayCount"></p>
+      <ul id="todayList"><li><p class="note">Loading...</p></li></ul>
+      <div class="pomo"><div><b id="pomoTime"></b><small id="pomoName"></small></div><button type="button" class="btn" id="pomoBtn"></button></div>
+      <h2>Sentences by heart</h2>
+      <p id="sayText"></p><span class="track"><i id="sayBar"></i></span>
+      <h3>Target by 13 June</h3><div class="seg" id="goalSeg"></div>
+      <p class="note">150 is a suggestion. The JLPT doesn't set a number of sentences.</p>
+    </div>
+    <div>
+      <h2>Milestones</h2>
+      <ol id="stages"></ol>
+      <p class="note">An item counts as learned once you've got it right in two rounds. JLPT publishes no official word list, so N5 and N4 here follow a widely used one.</p>
+      <h2 id="saveTitle">Saved progress</h2>
+      <p id="saveText" role="status"></p>
+      <div id="hubBox" hidden>
+        <form id="hubForm">
+          <p class="note">To see the same progress on every device, save it to a secret gist in your GitHub account. <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Daruma%20Kana">Create a key</a> with only "gist" ticked and an end date after your exam, then paste it here. Do this once on each device.</p>
+          <div class="type"><input id="hubKey" type="password" aria-label="GitHub key" placeholder="ghp_..." autocomplete="off" autocapitalize="none" spellcheck="false"><button class="btn">Connect</button></div>
+          <p class="note">The key can read and change your gists, so use it only on your own devices. It stays in this browser. A secret gist isn't listed, but anyone with its link can open it.</p>
+        </form>
+        <button type="button" class="link" id="hubOff">Disconnect GitHub</button>
+      </div>
+      <details id="mover"><summary>Move progress with a code</summary>
+        <p class="note">Copy the code from where you studied, then paste it in the other place. Both are combined.</p>
+        <button type="button" class="btn" id="codeCopy">Copy my code</button>
+        <textarea id="codeBox" rows="3" aria-label="Progress code" placeholder="Paste a code here" autocomplete="off" spellcheck="false"></textarea>
+        <button type="button" class="btn" id="codeUse">Add this progress</button>
+        <p id="codeNote" role="status"></p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<main id="quiz" class="screen" hidden>
+  <div class="quizbar">
+    <button id="quitBtn" class="round" type="button" aria-label="Leave this round"><svg><use href="#i-close"/></svg></button>
+    <div class="bar"><i id="barFill"></i></div>
+    <output id="counter"></output>
+  </div>
+  <div class="stage">
+    <div class="peek"><div class="daruma" id="quizDaruma"></div><p id="combo" class="combo" hidden></p></div>
+    <article class="card" id="card"></article>
+    <div id="answers"></div>
+  </div>
+  <p id="live" class="sr" aria-live="assertive"></p>
+</main>
+
+<main id="results" class="screen" hidden>
+  <section class="hero"><div class="daruma" id="endDaruma"></div></section>
+  <section class="sheet">
+    <h2 id="endTitle"></h2>
+    <p id="endText"></p>
+    <div id="endMissed"></div>
+    <div class="actions" id="endActions"></div>
+  </section>
+</main>
+
+<main id="lesson" class="screen" hidden>
+  <div class="quizbar">
+    <button id="lessonBack" class="round" type="button" aria-label="Back to the kanji list"><svg><use href="#i-close"/></svg></button>
+    <h2 id="lessonName"></h2><output id="lessonNo"></output>
+  </div>
+  <section class="sheet">
+    <div class="lesson">
+      <div>
+        <div id="lessonArt"></div>
+        <label class="mix" for="mix"><span>Picture</span><input id="mix" type="range" min="0" max="100" value="0" aria-label="Slide from picture to kanji"><span>Kanji</span></label>
+        <button id="strokesBtn" class="btn plain" type="button">Show stroke order</button>
+      </div>
+      <div id="lessonInfo"></div>
+    </div>
+    <div class="startbar pair"><button id="lessonPrev" class="btn" type="button">Back</button><button id="lessonNext" class="btn go" type="button"></button></div>
+  </section>
+</main>
+
+<nav id="nav" hidden><button type="button" data-nav="practice">Practice</button><button type="button" data-nav="learn">Learn</button><button type="button" data-nav="test">Test</button><button type="button" data-nav="plan">Plan</button></nav>
+
+<dialog id="detail"><div id="detailBody"></div></dialog>
+
+<script src="strokes.js"></script>
+<script src="art.js"></script>
+<script src="recognizer.js"></script>
+<script src="core.js"></script>
+<script src="quiz.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

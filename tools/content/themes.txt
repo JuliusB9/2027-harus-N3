@@ -1,0 +1,530 @@
+# food|Food
+すし|sushi
+ごはん|rice, meal
+たまご|egg
+にく|meat
+さかな|fish
+とうふ|tofu
+みそ|miso
+しお|salt
+さとう|sugar
+うどん|udon noodles
+パン|bread
+ピザ|pizza
+ケーキ|cake
+サラダ|salad
+カレー|curry
+チーズ|cheese
+ラーメン|ramen
+バター|butter
+スープ|soup
+アイス|ice cream
+# fruit|Fruit & veg
+りんご|apple
+みかん|mandarin orange
+いちご|strawberry
+もも|peach
+ぶどう|grape
+すいか|watermelon
+なす|eggplant
+だいこん|white radish
+やさい|vegetable
+くだもの|fruit
+バナナ|banana
+メロン|melon
+レモン|lemon
+トマト|tomato
+マンゴー|mango
+パパイヤ|papaya
+キウイ|kiwi
+ココナッツ|coconut
+キャベツ|cabbage
+ドリアン|durian
+# drinks|Drinks
+みず|water
+おちゃ|green tea
+おゆ|hot water
+ぎゅうにゅう|cow's milk
+おさけ|alcohol, sake
+コーヒー|coffee
+ジュース|juice
+ミルク|milk
+ビール|beer
+ワイン|wine
+コーラ|cola
+ココア|hot chocolate
+ソーダ|soda
+コップ|glass, cup
+# animals|Animals
+ねこ|cat
+いぬ|dog
+とり|bird
+うさぎ|rabbit
+さる|monkey
+うま|horse
+うし|cow
+ぶた|pig
+くま|bear
+ぞう|elephant
+とら|tiger
+かめ|turtle
+へび|snake
+ねずみ|mouse
+ライオン|lion
+パンダ|panda
+コアラ|koala
+ペンギン|penguin
+イルカ|dolphin
+ゴリラ|gorilla
+キリン|giraffe
+カンガルー|kangaroo
+# nature|Nature & weather
+やま|mountain
+うみ|sea
+かわ|river
+そら|sky
+ほし|star
+つき|moon
+あめ|rain
+ゆき|snow
+かぜ|wind
+はな|flower
+もり|forest
+いし|stone
+なつ|summer
+ふゆ|winter
+さくら|cherry blossom
+くも|cloud
+ビーチ|beach
+ジャングル|jungle
+オアシス|oasis
+# home|Home & things
+いえ|house
+へや|room
+まど|window
+いす|chair
+つくえ|desk
+かぎ|key
+かさ|umbrella
+とけい|clock, watch
+でんわ|telephone
+はこ|box
+かばん|bag
+めがね|glasses
+ドア|door
+テーブル|table
+ベッド|bed
+ソファ|sofa
+テレビ|television
+トイレ|toilet
+シャワー|shower
+カメラ|camera
+ナイフ|knife
+スプーン|spoon
+# places|Places & transport
+えき|station
+みせ|shop
+みち|road
+まち|town
+ちず|map
+くるま|car
+でんしゃ|train
+じてんしゃ|bicycle
+ひこうき|airplane
+ふね|ship
+くうこう|airport
+びょういん|hospital
+バス|bus
+タクシー|taxi
+ホテル|hotel
+レストラン|restaurant
+コンビニ|convenience store
+デパート|department store
+スーパー|supermarket
+インドネシア|Indonesia
+バリ|Bali
+ジャカルタ|Jakarta
+# people|People & body
+わたし|I, me
+ともだち|friend
+かぞく|family
+こども|child
+せんせい|teacher
+がくせい|student
+いしゃ|doctor
+あたま|head
+め|eye
+みみ|ear
+くち|mouth
+て|hand
+あし|leg, foot
+かお|face
+おなか|stomach
+スタッフ|staff
+モデル|model
+ファン|fan
+アイドル|pop idol
+リーダー|leader
+# hobby|School & hobbies
+ほん|book
+かみ|paper
+えんぴつ|pencil
+じしょ|dictionary
+しゅくだい|homework
+がっこう|school
+うた|song
+え|picture
+しゃしん|photo
+えいが|movie
+まんが|manga
+ノート|notebook
+ペン|pen
+テスト|test
+クラス|class
+ゲーム|game
+アニメ|anime
+サッカー|soccer
+テニス|tennis
+ギター|guitar
+ピアノ|piano
+パソコン|computer
+スマホ|smartphone
+# daily|Everyday words
+おはよう|good morning
+ありがとう|thank you
+さようなら|goodbye
+すみません|excuse me, sorry
+おやすみ|good night
+はい|yes
+いいえ|no
+きょう|today
+あした|tomorrow
+きのう|yesterday
+いま|now
+おおきい|big
+ちいさい|small
+あつい|hot
+さむい|cold (weather)
+おいしい|delicious
+かわいい|cute
+バイバイ|bye-bye
+ニュース|news
+サイズ|size
+カード|card
+ポイント|point
+# chat|Casual chat
+うん|yeah
+ううん|nah
+まじ|seriously, for real
+やばい|crazy, awesome, terrible
+すごい|amazing
+うそ|no way, a lie
+めっちゃ|super, really (casual)
+ちょっと|a little, um...
+たぶん|maybe, probably
+やっぱり|as I thought, after all
+なるほど|I see, that makes sense
+とりあえず|for now, first of all
+べつに|not really, nothing much
+いちおう|just in case, more or less
+なんか|like, kind of, something
+だから|so, that's why
+でも|but
+じゃあ|well then
+ところで|by the way
+たしかに|true, that's for sure
+もちろん|of course
+ぜんぜん|not at all
+まあまあ|so-so
+だいじょうぶ|okay, no problem
+だめ|no good, not allowed
+ほんと|really, truth
+あいつ|that guy (rough)
+みんな|everyone
+さいこう|the best
+さいあく|the worst
+# feelings|Feelings & people
+うれしい|happy, glad
+たのしい|fun
+かなしい|sad
+さびしい|lonely
+こわい|scary, scared
+はずかしい|embarrassed
+くやしい|frustrated, bitter
+ねむい|sleepy
+つかれた|tired
+いそがしい|busy
+ひま|free, nothing to do
+むかつく|irritating
+うらやましい|jealous, envious
+なつかしい|nostalgic
+めんどくさい|a hassle
+やさしい|kind
+おもしろい|funny, interesting
+つまらない|boring
+まじめ|serious, hard-working
+かっこいい|cool, good-looking
+うるさい|noisy, annoying
+しあわせ|happiness
+しんぱい|worry
+びっくり|surprised
+きんちょう|nervousness
+ドキドキ|heart pounding
+イライラ|on edge
+ワクワク|excited
+# online|Phone & internet
+アプリ|app
+メッセージ|message
+スタンプ|chat sticker
+グループ|group
+アカウント|account
+パスワード|password
+ログイン|login
+ダウンロード|download
+アップデート|update
+フォロー|follow
+いいね|a like (social media)
+バズる|to go viral
+ググる|to google
+充電/じゅうでん|charging (battery)
+動画/どうが|video
+投稿/とうこう|a post
+既読/きどく|read (message status)
+返信/へんしん|reply
+検索/けんさく|search
+画面/がめん|screen
+共有/きょうゆう|sharing
+設定/せってい|settings
+保存/ほぞん|saving (a file)
+削除/さくじょ|deletion
+通知/つうち|notification
+電波/でんぱ|signal, reception
+# qa|QA & testing
+不具合/ふぐあい|defect, malfunction
+バグ|bug
+テストケース|test case
+テスト項目/てすとこうもく|test item
+テスト計画/てすとけいかく|test plan
+テスト環境/てすとかんきょう|test environment
+単体テスト/たんたいてすと|unit test
+結合テスト/けつごうてすと|integration test
+回帰テスト/かいきてすと|regression test
+自動化/じどうか|automation
+手動/しゅどう|manual, by hand
+再現/さいげん|reproduction (of a bug)
+再現手順/さいげんてじゅん|steps to reproduce
+手順書/てじゅんしょ|procedure document
+期待結果/きたいけっか|expected result
+実行結果/じっこうけっか|actual result
+検証/けんしょう|verification
+品質保証/ひんしつほしょう|quality assurance
+原因/げんいん|cause
+影響範囲/えいきょうはんい|scope of impact
+優先度/ゆうせんど|priority level
+重要度/じゅうようど|severity
+障害/しょうがい|system failure
+仕様/しよう|specification
+仕様書/しようしょ|specification document
+要件/ようけん|requirement
+報告書/ほうこくしょ|written report
+合格/ごうかく|pass
+不合格/ふごうかく|fail
+見落とし/みおとし|oversight, something missed
+# it|IT & development
+開発者/かいはつしゃ|developer
+設計/せっけい|design (of a system)
+実装/じっそう|implementation
+環境/かんきょう|environment
+本番/ほんばん|production (live system)
+検証環境/けんしょうかんきょう|staging environment
+修正/しゅうせい|fix, correction
+変更/へんこう|change
+更新/こうしん|update, refresh
+導入/どうにゅう|introduction, rollout
+運用/うんよう|operation (of a system)
+保守/ほしゅ|maintenance
+機能/きのう|feature, function
+性能/せいのう|performance
+権限/けんげん|permission, access rights
+認証/にんしょう|authentication
+接続/せつぞく|connection
+入力/にゅうりょく|input
+出力/しゅつりょく|output
+処理/しょり|processing
+情報/じょうほう|information
+技術/ぎじゅつ|technology, skill
+データベース|database
+サーバー|server
+ブラウザ|browser
+ボタン|button
+エラー|error
+ログ|log
+コード|code
+リリース|release
+レビュー|review
+バックアップ|backup
+セキュリティ|security
+ユーザー|user
+# office|Office basics
+会社/かいしゃ|company
+仕事/しごと|work, job
+会議/かいぎ|meeting
+部長/ぶちょう|department manager
+課長/かちょう|section manager
+社長/しゃちょう|company president
+上司/じょうし|boss, superior
+同僚/どうりょう|colleague
+部下/ぶか|subordinate
+新人/しんじん|new hire
+社員/しゃいん|employee
+正社員/せいしゃいん|permanent employee
+派遣/はけん|temp staff
+部署/ぶしょ|department
+営業/えいぎょう|sales
+人事/じんじ|human resources
+経理/けいり|accounting
+総務/そうむ|general affairs
+広報/こうほう|public relations
+開発/かいはつ|development
+企画/きかく|planning
+出勤/しゅっきん|going to work
+退勤/たいきん|leaving work
+残業/ざんぎょう|overtime
+休憩/きゅうけい|break, rest
+有給/ゆうきゅう|paid leave
+出張/しゅっちょう|business trip
+在宅勤務/ざいたくきんむ|working from home
+転勤/てんきん|job transfer
+名刺/めいし|business card
+給料/きゅうりょう|salary
+# project|Projects & meetings
+資料/しりょう|documents, materials
+議題/ぎだい|agenda item
+議事録/ぎじろく|meeting minutes
+締め切り/しめきり|deadline
+納期/のうき|delivery date
+進捗/しんちょく|progress
+報告/ほうこく|report
+連絡/れんらく|contact, getting in touch
+相談/そうだん|asking for advice
+確認/かくにん|confirmation, check
+承認/しょうにん|approval
+提案/ていあん|proposal
+検討/けんとう|consideration, review
+延期/えんき|postponement
+中止/ちゅうし|cancellation
+目標/もくひょう|goal, target
+課題/かだい|issue, task to solve
+対応/たいおう|handling, dealing with
+担当者/たんとうしゃ|person in charge
+予定/よてい|plan, schedule
+打ち合わせ/うちあわせ|planning meeting
+発表/はっぴょう|presentation
+成果/せいか|results
+改善/かいぜん|improvement
+優先/ゆうせん|priority
+スケジュール|schedule
+プロジェクト|project
+チーム|team
+フィードバック|feedback
+# client|Clients & money
+取引先/とりひきさき|business partner
+お客様/おきゃくさま|customer
+契約/けいやく|contract
+見積もり/みつもり|estimate, quote
+請求書/せいきゅうしょ|invoice
+領収書/りょうしゅうしょ|receipt
+注文/ちゅうもん|order
+支払い/しはらい|payment
+振込/ふりこみ|bank transfer
+売上/うりあげ|sales, revenue
+利益/りえき|profit
+赤字/あかじ|deficit, in the red
+黒字/くろじ|surplus, in the black
+予算/よさん|budget
+経費/けいひ|expenses
+費用/ひよう|cost
+割引/わりびき|discount
+値段/ねだん|price
+税金/ぜいきん|tax
+商品/しょうひん|product
+市場/しじょう|market
+競合/きょうごう|competitor
+需要/じゅよう|demand
+投資/とうし|investment
+交渉/こうしょう|negotiation
+品質/ひんしつ|quality
+在庫/ざいこ|stock, inventory
+# jobhunt|Job hunting
+就職活動/しゅうしょくかつどう|job hunting
+面接/めんせつ|interview
+面接官/めんせつかん|interviewer
+履歴書/りれきしょ|résumé
+職務経歴書/しょくむけいれきしょ|work history document
+応募/おうぼ|application
+募集/ぼしゅう|recruitment
+採用/さいよう|hiring
+内定/ないてい|job offer
+不採用/ふさいよう|rejection
+転職/てんしょく|changing jobs
+退職/たいしょく|leaving a job
+経験/けいけん|experience
+強み/つよみ|strength
+弱み/よわみ|weakness
+志望動機/しぼうどうき|reason for applying
+自己紹介/じこしょうかい|self-introduction
+資格/しかく|qualification
+能力/のうりょく|ability
+学歴/がくれき|educational background
+卒業/そつぎょう|graduation
+勤務時間/きんむじかん|working hours
+勤務地/きんむち|work location
+年収/ねんしゅう|annual income
+福利厚生/ふくりこうせい|employee benefits
+試用期間/しようきかん|probation period
+将来/しょうらい|future
+在留資格/ざいりゅうしかく|residence status, visa status
+# travel|Travel
+旅行/りょこう|trip, travel
+切符/きっぷ|ticket
+改札/かいさつ|ticket gate
+乗り換え/のりかえ|transfer (trains)
+終電/しゅうでん|last train
+新幹線/しんかんせん|bullet train
+片道/かたみち|one way
+往復/おうふく|round trip
+予約/よやく|reservation
+荷物/にもつ|luggage
+両替/りょうがえ|money exchange
+免税/めんぜい|tax free
+温泉/おんせん|hot spring
+旅館/りょかん|Japanese inn
+お土産/おみやげ|souvenir
+観光/かんこう|sightseeing
+入口/いりぐち|entrance
+出口/でぐち|exit
+右/みぎ|right
+左/ひだり|left
+まっすぐ|straight ahead
+遅延/ちえん|delay
+満席/まんせき|fully booked
+パスポート|passport
+チェックイン|check-in
+# health|Health & emergencies
+病気/びょうき|illness
+風邪/かぜ|a cold
+熱/ねつ|fever
+頭痛/ずつう|headache
+薬/くすり|medicine
+薬局/やっきょく|pharmacy
+怪我/けが|injury
+保険証/ほけんしょう|health insurance card
+救急車/きゅうきゅうしゃ|ambulance
+警察/けいさつ|police
+交番/こうばん|police box
+地震/じしん|earthquake
+火事/かじ|fire
+台風/たいふう|typhoon
+避難/ひなん|evacuation
+危険/きけん|danger
+アレルギー|allergy

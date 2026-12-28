@@ -1,0 +1,147 @@
+# N5
+G|私＿学生です。|は;を;に;で|は marks the topic: "As for me, I'm a student."
+G|毎朝コーヒー＿飲みます。|を;が;に;で|を marks the thing you drink.
+G|七時＿起きます。|に;で;を;へ|Clock times take に.
+G|図書館＿本を読みます。|で;に;を;が|で marks where an action happens.
+G|机の上＿本があります。|に;で;を;へ|に marks where something exists.
+G|友だち＿映画を見ました。|と;を;へ;で|と means "together with".
+G|バス＿会社へ行きます。|で;に;を;と|で marks the means of transport.
+G|これは私＿かばんです。|の;は;を;に|の links the owner to the thing.
+G|りんご＿みかんを買いました。|と;は;が;に|と joins two nouns: "apples and oranges".
+G|猫＿好きです。|が;を;に;で|好き takes が for the thing you like.
+G|田中さんは学生です。山田さん＿学生です。|も;は;が;を|も means "also".
+G|九時から五時＿働きます。|まで;から;に;で|から...まで means "from ... until".
+G|昨日は寒＿です。|かった;くない;い;くて|Yesterday needs the past form: 寒かったです.
+G|この部屋は静か＿、きれいです。|で;くて;な;に|A な-adjective joins with で.
+G|この店は安＿、おいしいです。|くて;で;い;く|An い-adjective joins with くて.
+G|私は肉を食べ＿。|ません;ないます;ました ません;じゃありません|The polite negative of 食べます is 食べません.
+G|昨日、友だちに会い＿。|ました;ます;ません;ましょう|昨日 (yesterday) needs the past form.
+G|すみません、ここに名前を書いて＿。|ください;ほしい;います;あります|〜てください is a polite request.
+G|今、雨が降って＿。|います;あります;ください;しました|〜ています shows something happening now.
+G|ここで写真を撮って＿いいですか。|も;は;を;が|〜てもいいですか asks for permission.
+G|水が飲み＿です。|たい;ます;て;た|Verb stem + たい means "want to".
+G|いっしょに昼ご飯を食べ＿か。|ません;ました;ない;た|〜ませんか is an invitation.
+G|犬が三＿います。|匹;人;枚;本|Small animals are counted with 匹.
+G|紙を二＿ください。|枚;本;匹;台|Flat things are counted with 枚.
+G|「＿行きますか。」「来週行きます。」|いつ;どこ;だれ;なに|The answer is a time, so the question is いつ.
+G|「＿と行きましたか。」「母と行きました。」|だれ;どこ;いつ;なん|The answer is a person, so the question is だれ.
+G|寝る＿、歯をみがきます。|前に;後で;ながら;まで|Dictionary form + 前に means "before doing".
+G|東京は大阪＿大きいです。|より;ほど;まで;から|より means "than".
+G|日本語は難しいです＿、おもしろいです。|が;から;ので;と|が joins two contrasting ideas: "but".
+G|頭が痛いです＿、帰ります。|から;が;でも;まで|から gives the reason: "so".
+V|のどがかわきました。＿を飲みます。|水;本;靴;駅|You are thirsty, so you drink water.
+V|雨が降っています。＿をさします。|傘;帽子;靴;窓|傘をさす means "put up an umbrella".
+V|寒いですから、窓を＿ください。|閉めて;開けて;飲んで;書いて|It's cold, so close the window.
+V|朝、シャワーを＿。|浴びます;着ます;入ります;飲みます|シャワーを浴びる is the set phrase.
+V|めがねを＿います。|かけて;着て;はいて;かぶって|Glasses go with かける.
+V|今日は月曜日です。明日は＿です。|火曜日;水曜日;日曜日;土曜日|Tuesday follows Monday.
+V|郵便局で＿を買いました。|切手;切符;薬;魚|Stamps are sold at the post office.
+V|父の姉は私の＿です。|おば;おじ;祖母;妹|Your father's older sister is your aunt.
+R|私は毎朝六時に起きます。七時に朝ご飯を食べて、八時に家を出ます。会社は九時に始まります。会社まで電車で四十分かかります。|この人は何時に家を出ますか。|八時;六時;七時;九時|八時に家を出ます is stated directly.
+R|昨日は日曜日でした。朝、部屋を掃除しました。午後、友だちと公園へ行きました。公園で写真をたくさん撮りました。夜は家で本を読みました。|昨日の午後、何をしましたか。|公園へ行きました;部屋を掃除しました;本を読みました;買い物をしました|午後、友だちと公園へ行きました.
+R|リナさんへ。今日の昼ご飯ですが、仕事がありますから、行くことができません。すみません。明日は時間があります。明日いっしょに食べませんか。田中|田中さんは今日、どうして昼ご飯に行きませんか。|仕事があるから;お金がないから;明日行ったから;病気だから|仕事がありますから gives the reason.
+R|駅の前に新しい喫茶店ができました。コーヒーは三百円です。ケーキは四百円ですが、コーヒーといっしょに買うと、六百円になります。休みは水曜日です。|コーヒーとケーキをいっしょに買うと、いくらですか。|六百円;七百円;四百円;三百円|いっしょに買うと、六百円になります.
+L|A:すみません、トイレはどこですか。B:二階です。エレベーターの右にあります。|Where is the toilet?|On the 2nd floor;On the 1st floor;On the 3rd floor;Outside|B says 二階です (second floor).
+L|A:明日、何時に会いましょうか。B:二時はどうですか。A:すみません、三時がいいです。B:はい、三時にしましょう。|What time will they meet?|3:00;2:00;1:00;4:00|They settle on 三時.
+L|A:何を飲みますか。B:コーヒーは飲みません。お茶をください。|What will B drink?|Green tea;Coffee;Water;Juice|B asks for お茶.
+L|A:いい天気ですね。B:そうですね。でも、明日は雨ですよ。|What will the weather be tomorrow?|Rainy;Sunny;Snowy;Windy|明日は雨です.
+L|A:この赤いかばんはいくらですか。B:三千円です。黒いのは二千円です。A:じゃあ、黒いのをください。|How much will A pay?|2,000 yen;3,000 yen;1,000 yen;5,000 yen|A buys the black one, which is 二千円.
+L|A:兄弟がいますか。B:はい、姉が一人と弟が二人います。|How many siblings does B have?|Three;One;Two;Four|One older sister and two younger brothers make three.
+# N4
+G|日本へ行った＿があります。|こと;もの;とき;の|〜たことがある means "have done before".
+G|薬を飲んだ＿いいですよ。|ほうが;ために;ことが;ように|〜たほうがいい gives advice.
+G|音楽を聞き＿、勉強します。|ながら;たら;ので;まで|〜ながら means doing two things at once.
+G|雨が＿、試合は中止です。|降ったら;降りながら;降っても;降るまで|〜たら means "if" or "when".
+G|明日は雨が降る＿しれません。|かも;だろ;そう;よう|〜かもしれない means "might".
+G|漢字を五百字覚え＿なりません。|なければ;ないで;なくて;なくても|〜なければならない means "must".
+G|もう大丈夫ですから、薬を飲ま＿いいです。|なくても;なければ;ないで;なくて|〜なくてもいい means "don't have to".
+G|ここに車を止めては＿。|いけません;なりました;ください;いいです|〜てはいけません forbids something.
+G|私は日本語の新聞が読＿ようになりました。|める;む;まれる;ませる|Potential form + ようになる: "came to be able to".
+G|先生に＿、うれしかったです。|ほめられて;ほめて;ほめさせて;ほめると|に + passive: "was praised by the teacher".
+G|母は弟に部屋を掃除＿。|させました;されました;できました;なりました|Causative させる: "made him clean".
+G|友だちが駅まで迎えに来て＿。|くれました;あげました;もらいました;やりました|くれる: someone did something for me.
+G|先生に作文を直して＿。|いただきました;くださいました;あげました;くれました|に + ていただく: I received the favour from the teacher.
+G|日本で働く＿、日本語を勉強しています。|ために;ように;のに;ながら|Verb of will + ために gives the purpose.
+G|忘れない＿、メモをします。|ように;ために;のに;ことに|Negative form + ように: "so that I don't".
+G|この荷物は重＿ですね。|そう;ような;らしく;みたいな|Adjective stem + そう: "looks heavy".
+G|天気予報によると、明日は晴れる＿です。|そう;ない;まま;つもり|Plain form + そうです reports what you heard.
+G|来年、国へ帰る＿です。|つもり;ところ;ばかり;わけ|〜つもり states an intention.
+G|今、ご飯を食べている＿です。|ところ;もの;ほど;ため|〜ているところ: "in the middle of doing".
+G|窓が開けて＿。|あります;います;おきます;しまいます|Transitive verb + てある: left in that state on purpose.
+G|会議の前に、資料をコピーして＿。|おきます;あります;みます;いきます|〜ておく: do something in advance.
+G|電車にかばんを忘れて＿。|しまいました;おきました;みました;ありました|〜てしまう: regret about something done.
+G|この靴を＿みてもいいですか。|はいて;はく;はいた;はき|〜てみる: "try doing".
+G|このボタンを押す＿、ドアが開きます。|と;なら;のに;ても|と states what always follows.
+G|一生懸命勉強した＿、合格できませんでした。|のに;ので;から;ために|のに: "even though".
+G|弟は私＿背が高くないです。|ほど;でも;まで;だけ|A は B ほど〜ない: "not as ... as".
+G|日本語を話すの＿上手ですね。|が;を;に;と|上手 takes が.
+G|お酒を飲み＿、頭が痛いです。|すぎて;ながら;やすくて;たくて|〜すぎる: "too much".
+G|この本は字が大きくて、読み＿です。|やすい;にくい;すぎ;かけ|〜やすい: "easy to".
+G|社長は何時に＿か。|いらっしゃいます;まいります;おります;うかがいます|いらっしゃる is the respectful form for someone else.
+V|会議に遅れました。電車が＿からです。|遅れた;急いだ;止めた;乗った|The train being late caused it.
+V|テストの＿を調べて、報告してください。|結果;経験;習慣;約束|結果 means "result".
+V|友だちとけんかしましたが、昨日＿しました。|仲直り;案内;遠慮;準備|仲直り means "making up".
+V|駅で財布を＿、警察に届けました。|拾って;落として;捨てて;なくして|You take a wallet you picked up (拾う) to the police.
+V|旅行の＿をします。かばんに服を入れます。|準備;約束;説明;経験|準備 means "preparation".
+V|この機械の＿方がわかりません。|使い;住み;泣き;笑い|使い方 means "how to use".
+V|暑いので、クーラーを＿ください。|つけて;消して;開けて;止めて|つける means "turn on".
+V|みんなの＿を聞いてから、決めましょう。|意見;景色;番組;趣味|意見 means "opinion".
+R|田中さんはIT会社で働いています。仕事はソフトのテストです。問題を見つけたら、開発の人に報告します。最近は忙しくて、毎日八時まで会社にいますが、仕事はおもしろいと言っています。|田中さんの仕事は何ですか。|ソフトのテストをすること;ソフトを売ること;会社を作ること;日本語を教えること|仕事はソフトのテストです.
+R|会議室を使う方へ。使う前に、受付で名前と時間を書いてください。会議室では飲み物を飲んでもいいですが、食べ物は食べないでください。終わったら、電気を消して、机をきれいにしてください。|会議室でしてもいいことはどれですか。|飲み物を飲むこと;食べ物を食べること;名前を書かないで使うこと;電気をつけたまま帰ること|飲み物を飲んでもいい gives permission.
+R|私は去年日本に来ました。はじめは日本語が全然わからなくて、買い物も大変でした。でも、毎日一時間勉強したので、今は会社の人と日本語で話せるようになりました。来年は日本語の試験を受けるつもりです。|この人はどうして日本語が話せるようになりましたか。|毎日勉強したから;買い物をしたから;試験を受けたから;日本で生まれたから|毎日一時間勉強したので gives the reason.
+R|山田さん、お疲れ様です。明日の会議ですが、部長が出張に行くことになったので、来週の火曜日に変わりました。時間と場所は同じです。資料は金曜日までに送ってください。佐藤|山田さんは何をしなければなりませんか。|金曜日までに資料を送る;明日会議に出る;出張に行く;会議の場所を変える|資料は金曜日までに送ってください.
+L|A:すみません、この画面が動かないんですが。B:じゃあ、一度パソコンを切って、もう一度つけてみてください。|What does B suggest?|Restart the computer;Buy a new computer;Call the manager;Change the password|切って、もう一度つけて means turn it off and on again.
+L|A:明日の飲み会、行く？B:行きたいんだけど、仕事が終わらなくて。A:そうか、残念だね。|Why can't B go?|Work isn't finished;B feels sick;B has no money;B dislikes parties|仕事が終わらなくて.
+L|A:資料はもうできましたか。B:あと少しです。三時までに送ります。A:会議は四時からですから、お願いします。|When will B send the documents?|By 3:00;By 4:00;Tomorrow;They were already sent|三時までに送ります.
+L|A:風邪ですか。B:はい、熱があって。A:今日は早く帰ったほうがいいですよ。|What does A tell B to do?|Go home early;Go to the hospital;Take medicine;Keep working|早く帰ったほうがいい.
+L|A:駅まで歩いて行けますか。B:歩くと三十分かかりますよ。バスなら十分です。A:じゃあ、バスで行きます。|How will A go to the station?|By bus;On foot;By taxi;By bicycle|A decides バスで行きます.
+L|A:日本の生活はどうですか。B:仕事は大変ですが、食べ物がおいしいし、みんな親切です。|What does B find hard?|The job;The food;The people;The weather|仕事は大変です.
+# N3
+G|彼は日本に十年も住んでいた＿、日本語がとても上手だ。|だけあって;ばかりに;くせに;にしても|だけあって: "as you'd expect from".
+G|忙しい＿、手伝ってくれてありがとう。|ところ;とおり;たび;うち|お忙しいところ thanks someone for help while busy.
+G|この歌を聞く＿、子どものころを思い出す。|たびに;うちに;ついでに;とおりに|たびに: "every time".
+G|熱い＿、早く食べてください。|うちに;あいだ;たびに;までに|うちに: "while it is still".
+G|説明書に書いてある＿、作ってください。|とおりに;ために;たびに;うちに|とおりに: "exactly as".
+G|買い物の＿、郵便局に寄った。|ついでに;たびに;うちに;とおりに|ついでに: "while you're at it".
+G|大雨の＿、試合は中止になった。|ため;うち;とおり;たび|ため can give a cause.
+G|彼は知っている＿、教えてくれない。|くせに;ので;ために;おかげで|くせに: "even though", with blame.
+G|先生の＿、合格できました。|おかげで;せいで;くせに;わりに|おかげで: "thanks to".
+G|バスが遅れた＿、遅刻してしまった。|せいで;おかげで;くせに;わりに|せいで blames the cause.
+G|値段の＿、おいしい店だ。|わりに;せいで;ために;とおりに|わりに: "considering, for".
+G|日本へ来てからずっと、忙しくなる＿だ。|一方;一度;一応;一番|一方だ: "keeps getting more and more".
+G|昨日はとても疲れていて、服を着た＿寝てしまった。|まま;きり;だけ;ほど|たまま: "still in that state".
+G|日本語を話せる＿、書くのは苦手だ。|といっても;というと;としたら;とともに|といっても: "although I say that".
+G|駅に着いた＿、電車が出てしまった。|とたん;うち;まま;ため|たとたん: "the moment that".
+G|一度決めた＿、最後までやるべきだ。|以上;以外;以下;以内|以上: "now that, since".
+G|子ども＿、大人も楽しめる映画だ。|だけでなく;ばかりに;だけに;ほどに|だけでなく...も: "not only ... but also".
+G|この問題は難しくて、だれにも解け＿。|っこない;たがる;きる;かけだ|っこない: "no way that".
+G|食べ＿のパンが机の上にある。|かけ;きり;そう;すぎ|かけの: "half-finished".
+G|長い小説を一日で読み＿。|きった;かけた;だした;あった|きる: "do completely".
+G|そんなことを言う＿じゃなかった。|べき;ため;うち;たび|べきじゃなかった: "shouldn't have".
+G|外国で一人で暮らすのは、寂しい＿。|に違いない;ようにする;ところだ;ことにする|に違いない: "must be, no doubt".
+G|あの真面目な人が、うそをつく＿。|わけがない;ことにする;ばかりだ;ようになる|わけがない: "there's no way".
+G|明日は試験だから、遊んでいる＿。|わけにはいかない;ことになっている;に違いない;ようになる|わけにはいかない: "can't afford to".
+G|会社の規則で、九時までに出勤する＿。|ことになっている;ことがある;ところだった;わけがない|ことになっている states a rule.
+G|もう少しで車にぶつかる＿。|ところだった;ことにした;ようになった;ばかりだ|ところだった: "almost happened".
+G|日本に来たばかりの＿は、何もわからなかった。|ころ;うち;たび;まで|ころ: "around the time when".
+G|アンケートの結果に＿、新しい計画を立てた。|基づいて;対して;比べて;とって|に基づいて: "based on".
+G|私に＿、家族が一番大切です。|とって;対して;ついて;よって|にとって: "for, from the view of".
+G|国に＿、文化が違う。|よって;とって;対して;ついて|によって: "depending on".
+V|この製品は＿がいいので、長く使える。|品質;人気;景気;調子|品質 means "quality".
+V|問題の＿を調べた結果、設定が間違っていた。|原因;目的;想像;感想|原因 means "cause".
+V|予定を＿して、会議を来週にした。|変更;発見;完成;参加|変更 means "change".
+V|失敗しても＿ないで、もう一度やってみよう。|あきらめ;あわて;あふれ;あずけ|あきらめる means "give up".
+V|道が込んでいて、約束の時間に＿そうもない。|間に合い;似合い;付き合い;話し合い|間に合う means "be in time".
+V|彼女は英語も中国語も＿話せる。|ぺらぺら;ぺこぺこ;ぴかぴか;ばらばら|ぺらぺら describes fluent speech.
+V|大切なデータなので、必ず＿しておいてください。|保存;保証;存在;保険|保存 means "saving" a file.
+V|仕事に＿まで、三か月ぐらいかかった。|慣れる;離れる;触れる;枯れる|慣れる means "get used to".
+R|ソフトウェアの開発では、早い段階でテストをすることが大切だと言われている。完成してから問題が見つかると、直すのに時間もお金もかかるからだ。最近は、設計の段階からテストの担当者が参加する会社も増えている。|早い段階でテストをするのはどうしてですか。|後で直すと時間とお金がかかるから;設計が簡単になるから;担当者が少ないから;完成が遅くなるから|直すのに時間もお金もかかるからだ gives the reason.
+R|私は毎日、寝る前に十分だけ単語を復習している。以前は休みの日に三時間続けて勉強していたが、次の週にはほとんど忘れてしまっていた。短い時間でも毎日続けるほうが、私には合っているようだ。|筆者の考えに合っているのはどれですか。|少しずつ毎日続けるほうがいい;休みの日にまとめて勉強するほうがいい;単語は覚えなくてもいい;寝る前は勉強しないほうがいい|短い時間でも毎日続けるほうが...合っている.
+R|お客様各位。いつもご利用いただき、ありがとうございます。システムの点検のため、七月十日の午前一時から五時まで、サービスを停止いたします。その間、ログインや予約はできません。ご迷惑をおかけしますが、よろしくお願いいたします。|七月十日の午前三時にできないことは何ですか。|予約すること;寝ること;電話を買うこと;メールを読むこと|From 1 to 5 a.m., ログインや予約はできません.
+R|在宅勤務が増えて、通勤の時間がなくなったことを喜ぶ人は多い。一方で、同僚と気軽に話す機会が減り、寂しいと感じる人もいる。そこで、ある会社では週に一度、仕事以外の話をするオンラインの時間を作った。参加した社員からは、相談しやすくなったという声が聞かれる。|この会社がオンラインの時間を作ったのはどうしてですか。|同僚と話す機会が減ったから;通勤時間が増えたから;仕事が少なくなったから;会議が長すぎたから|そこで points back to the lost chances to talk.
+L|A:新しい機能のテスト、どうなってる？B:だいたい終わったんですが、一つだけ不具合が見つかって。今、開発チームに直してもらっているところです。|What is happening now?|The developers are fixing a defect;Testing has not started;The feature was released;The test was cancelled|今、開発チームに直してもらっているところです.
+L|A:来週の出張、飛行機で行くの？B:新幹線にしようと思ってる。時間は少しかかるけど、中で仕事ができるから。|Why does B choose the bullet train?|B can work on board;It is faster;It is cheaper;The flights are full|中で仕事ができるから.
+L|A:この書類、今日中に出さないといけませんか。B:いいえ、明後日までで大丈夫です。ただ、部長のサインが必要なので、早めに準備してください。|What does the document need?|The manager's signature;A photo;A payment;A translation|部長のサインが必要.
+L|A:日本語の勉強、続いてる？B:それが、最近忙しくてさぼりがちなんだ。A:五分でもいいから、毎日やったほうがいいよ。|What does A advise?|Study every day, even briefly;Take a break;Join a class;Study only on weekends|五分でもいいから、毎日.
+L|A:お客様から、画面が開かないという連絡がありました。B:何件ぐらい？A:三件です。B:じゃあ、まずサーバーを確認しよう。|What will they do first?|Check the server;Call the customers;Update the app;Write a report|まずサーバーを確認しよう.
+L|A:面接、どうだった？B:緊張したけど、思ったよりうまく話せた。結果は来週わかるって。|How did the interview go?|Better than expected;Very badly;It was postponed;B forgot to go|思ったよりうまく話せた.
