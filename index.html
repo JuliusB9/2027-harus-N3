@@ -88,6 +88,7 @@
       <h3>Level</h3><div class="seg" id="testLevel"></div>
       <h3>Questions</h3><div class="seg" id="testCount"></div>
       <p class="note" id="testNote"></p>
+      <button type="button" class="link" id="testMic">Check my microphone</button>
       <button type="button" class="btn go" id="testBtn"><b>Start test</b><span id="testInfo"></span></button>
     </div>
     <div>
@@ -181,6 +182,13 @@
 
 <nav id="nav" hidden><button type="button" data-nav="practice">Practice</button><button type="button" data-nav="learn">Learn</button><button type="button" data-nav="test">Test</button><button type="button" data-nav="plan">Plan</button></nav>
 
+<dialog id="micDialog">
+  <h2>Microphone check</h2>
+  <p id="checkSay" role="status"></p>
+  <span class="track"><i id="checkBar"></i></span>
+  <div class="actions"><button type="button" class="btn" id="checkMine" hidden>Play my voice</button><button type="button" class="btn" id="checkModel" hidden>Play the Japanese voice</button><button type="button" class="btn red" id="checkStart">Start</button><button type="button" class="btn" id="checkClose">Close</button></div>
+</dialog>
+
 <dialog id="detail"><div id="detailBody"></div></dialog>
 
 <script src="strokes.js"></script>
@@ -188,6 +196,7 @@
 <script src="recognizer.js"></script>
 <script src="core.js"></script>
 <script src="quiz.js"></script>
+<script src="speak.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

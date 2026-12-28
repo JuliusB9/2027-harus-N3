@@ -243,9 +243,9 @@ function renderTest() {
   seg($('#testWhat'), WHAT, t.what); seg($('#testHow'), [['speak', 'Say it'], ['pick', 'Choose'], ['type', 'Type it']], t.how); seg($('#testLevel'), lv, t.level);
   seg($('#testCount'), [[10, '10'], [20, '20'], [50, '50'], [999, 'All']].filter(c => c[0] < 999 || ['hira', 'kata'].includes(t.what)), t.count);
   if (!$('#testCount [aria-pressed=true]')) { t.count = 20; return renderTest(); }
-  $('#testNote').textContent = t.how === 'speak' ? 'You see the Japanese and say it out loud. Works in Safari and Chrome. In the Claude app, use the microphone on your Japanese keyboard.'
+  $('#testNote').textContent = t.how === 'speak' ? 'You see the Japanese and say it out loud. On iPhone, use Safari. In the Claude app, use the microphone on your Japanese keyboard.'
     : t.what === 'phrase' && t.how === 'pick' ? 'You see the Japanese and choose its meaning.' : `You see the Japanese and ${t.how === 'pick' ? 'choose' : 'type'} its romaji. Answers come at the end.`;
-  $('#testInfo').textContent = best(testKey());
+  $('#testMic').hidden = t.how !== 'speak'; $('#testInfo').textContent = best(testKey());
   seg($('#jlptTabs'), ['N5', 'N4', 'N3'].map(x => [x, x]), V.jlpt);
   const n = INDEX.jlpt[V.jlpt], row = (k, name, info) => `<button type="button" data-section="${k}"><b>${name}</b><small>${info}</small><em>${best(`${V.jlpt}-${k}`)}</em></button>`;
   $('#jlptList').innerHTML = row('mini', 'Mini test', '26 questions, answers at the end') + row('K', 'Kanji & words', '20 new questions each time') + row('G', 'Grammar', `${n.G} questions`) + row('V', 'Vocabulary in context', `${n.V} questions`) + row('R', 'Reading', `${n.R} short texts`) + row('L', 'Listening', `${n.L} conversations`);
@@ -256,6 +256,7 @@ $('#test').addEventListener('click', e => {
   if (k) { t[k] = k === 'count' ? +b.dataset.v : b.dataset.v; renderTest(); }
   else if (p === 'jlptTabs') { V.jlpt = b.dataset.v; renderTest(); }
   else if (b.dataset.section) { const s = b.dataset.section; begin(b, [], () => startJlpt(V.jlpt, s, s === 'K' ? 20 : 99, s === 'mini').catch(() => { b.querySelector('small').textContent = 'Could not load. Tap to try again.'; })); }
+  else if (b.id === 'testMic') openMicCheck();
   else if (b.id === 'testBtn') {
     const kana = ['hira', 'kata'].includes(t.what), sets = kana ? [] : setsOf(t.what).filter(s => s.g === t.level);
     begin(b, sets.map(s => s.pack), () => {

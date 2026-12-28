@@ -118,7 +118,7 @@ const jpHtml = (text, cls = 'big') => `<div class="kana ${cls}${text.length > 8 
 
 function renderCard() {
   const c = card(), ask = Q.phase === 'ask';
-  $('#quiz').classList.toggle('writing', Q.mode === 'write'); $('#quiz').classList.toggle('reading', Q.kind === 'jlpt');
+  $('#quiz').classList.toggle('writing', Q.mode === 'write'); $('#quiz').classList.toggle('reading', Q.kind === 'jlpt'); $('#quiz').classList.toggle('saying', Q.mode === 'speak');
   $('#barFill').style.width = Q.i / Q.cards.length * 100 + '%';
   $('#counter').textContent = `${Q.i + 1}/${Q.cards.length}`;
   $('#combo').hidden = Q.exam || Q.combo < 3; $('#combo').textContent = `${Q.combo} in a row`;
@@ -234,7 +234,7 @@ $('#quiz').addEventListener('click', e => {
     hear: () => Q.kind === 'jlpt' ? play(c.q.a, c.q.s) : sayItem(ITEMS[c.id]),
     undo: () => { c.slots[c.at].pop(); renderAnswers(); }, trace: () => { c.trace = !c.trace; c.traced = true; renderAnswers(); },
     slot: () => { c.at = +b.dataset.i; renderAnswers(); }, check: checkDrawing,
-    mic: () => mic ? stopMic(true) : startMic(), keyboard: () => { c.byHand = !c.byHand; renderAnswers(); $('#heard')?.focus(); },
+    mic: () => mic ? mic.finish() : startMic(), retry: () => { c.byHand = false; micWhy = ''; startMic(); }, keyboard: () => { c.byHand = !c.byHand; stopMic(); renderAnswers(); $('#heard')?.focus(); }, miccheck: openMicCheck,
     said: () => settle(true, 'Good work!', 'You marked this one yourself.', 'marked right'), notyet: () => settle(false, 'Listen and repeat', '', c.heard || 'not said'),
   })[b.dataset.do]?.();
 });
@@ -298,69 +298,6 @@ function checkDrawing() {
   }
   settle(ok, ok ? praise() : 'Not quite', note, 'drawing');
 }
-
-/* ---------- speaking ----------
-   The browser's speech recognition writes what it heard, often as kanji (か comes back as 蚊),
-   so every possible reading of that text is compared with the reading we asked for. */
-const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-let mic = null, micBlocked = !SR, READ = null;
-const loadReadings = () => READ ? Promise.resolve(READ) : getJson('data/readings.json').then(d => READ = d).catch(() => READ = {});
-const DIGITS = { 0: ['ぜろ', 'れい'], 1: ['いち'], 2: ['に'], 3: ['さん'], 4: ['よん', 'し'], 5: ['ご'], 6: ['ろく'], 7: ['なな', 'しち'], 8: ['はち'], 9: ['きゅう', 'く'], 10: ['じゅう'] };
-function soundsOf(text) {
-  text = text.normalize('NFKC').replace(/[\s、。？！?!.,・「」]/g, '');
-  let ways = [''], i = 0;
-  while (i < text.length && ways.length) {
-    let len = 1, reads = null;
-    const num = text.slice(i).match(/^(10|\d)/);
-    if (num) { len = num[0].length; reads = DIGITS[num[0]]; }
-    else if (/[一-鿿々]/.test(text[i])) { for (len = Math.min(6, text.length - i); len; len--) if (READ?.[text.slice(i, i + len)]) { reads = READ[text.slice(i, i + len)]; break; } if (!len) { len = 1; reads = ['']; } }
-    else reads = [toHira(text[i])];
-    ways = uniq(ways.flatMap(w => reads.map(r => w + r))).slice(0, 400); i += len;
-  }
-  return ways;
-}
-function distance(a, b) {
-  let row = Array.from({ length: b.length + 1 }, (_, j) => j);
-  for (let i = 1; i <= a.length; i++) { let prev = row[0]; row[0] = i; for (let j = 1; j <= b.length; j++) { const t = row[j]; row[j] = Math.min(row[j] + 1, row[j - 1] + 1, prev + (a[i - 1] === b[j - 1] ? 0 : 1)); prev = t; } }
-  return row[b.length];
-}
-const bare = s => s.normalize('NFKC').replace(/[\s、。？！?!.,・「」]/g, '');
-function heardRight(texts, it) {
-  const want = [it.ro, ...(it.type === 'kanji' ? it.accept : [])].map(r => kunrei(canon(r)));
-  // Exact for single sounds; longer lines may differ by a sound or two, as recognisers often do.
-  const slack = it.type === 'phrase' ? 0.2 : want[0].length > 7 ? 0.12 : 0;
-  return texts.some(t => bare(t) === bare(it.show) || (it.type === 'phrase' && distance(bare(t), bare(it.show)) <= bare(it.show).length * 0.2) ||
-    soundsOf(t).some(w => { const got = kunrei(canon(toRomaji(w))); return got && want.some(x => got === x || (slack && distance(got, x) <= x.length * slack)); }));
-}
-function speakHtml(c) {
-  const byHand = micBlocked || c.byHand;
-  return `<div class="speak">${byHand
-    ? `<p class="ask">${micBlocked ? (SR ? 'The microphone is not available here. Open this page in Safari or Chrome to use it, or use one of these:' : 'This browser has no speech recognition. Try Safari or Chrome, or use one of these:') : 'Two other ways to answer:'}</p>
-      <form class="type" id="heardForm"><input id="heard" lang="ja" aria-label="What you said" placeholder="Japanese keyboard mic" autocomplete="off"><button class="btn">Check</button></form>
-      <p class="ask">On your phone, switch to the Japanese keyboard, tap its microphone key and say it.</p>
-      <div class="tools"><button type="button" class="btn" data-do="hear">${ICON('sound')} Compare</button><button type="button" class="btn" data-do="said">I said it right</button><button type="button" class="btn" data-do="notyet">Not yet</button></div>`
-    : `<button type="button" id="micBtn" class="mic${mic ? ' on' : ''}" data-do="mic" aria-label="${mic ? 'Stop' : 'Speak'}">${ICON('mic')}</button><p class="heard" id="heardNote" role="status">${esc(c.heardNote || 'Tap, then say it')}</p>
-      <div class="after">${c.tries ? `<button type="button" class="link" data-do="notyet">${Q.exam ? 'Move on' : 'Show me the answer'}</button>` : ''}<button type="button" class="link" data-do="keyboard">Mic not working?</button></div>`}</div>`;
-}
-function stopMic(send) { const m = mic; mic = null; if (m) { try { send ? m.stop() : m.abort(); } catch {} } if (!send) sessionType('playback'); }
-function startMic() {
-  const c = card(); hush(); sessionType('auto');
-  const r = new SR(); r.lang = 'ja-JP'; r.maxAlternatives = 10; r.interimResults = false; mic = r;
-  let done = false;
-  const note = t => { c.heardNote = t; if (Q && card() === c && Q.phase === 'ask') renderAnswers(); };
-  r.onresult = async e => { done = true; mic = null; const texts = [...e.results].flatMap(x => [...x].map(a => a.transcript)); await loadReadings(); sessionType('playback'); judgeSpeech(c, texts); };
-  r.onerror = e => { done = true; mic = null; if (['not-allowed', 'service-not-allowed', 'audio-capture', 'language-not-supported'].includes(e.error)) micBlocked = true; note(e.error === 'no-speech' ? "I didn't hear anything. Try again." : 'That did not come through. Try again.'); };
-  r.onend = () => { if (!done) { mic = null; note("I didn't hear anything. Try again."); } };
-  try { r.start(); note('Listening...'); } catch { mic = null; micBlocked = true; note(''); }
-}
-function judgeSpeech(c, texts) {
-  if (!Q || card() !== c || Q.phase !== 'ask' || !texts.length) return;
-  const it = ITEMS[c.id], ok = heardRight(texts, it); c.heard = texts[0]; c.tries++;
-  if (ok) return settle(true, praise(), '', texts[0]);
-  if (c.tries >= (Q.exam ? 2 : 3)) return settle(false, 'Not quite', `I heard ${texts[0]}`, texts[0]);
-  c.heardNote = `I heard "${texts[0]}". Try again.`; renderAnswers();
-}
-async function submitHeard() { const v = $('#heard').value.trim(); if (!v) return; const c = card(); await loadReadings(); judgeSpeech(c, [v]); }
 
 /* ---------- JLPT questions ---------- */
 const SECTION = { V: 'Vocabulary', K: 'Kanji & words', G: 'Grammar', R: 'Reading', L: 'Listening' };
