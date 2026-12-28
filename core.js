@@ -230,7 +230,29 @@ function beep(notes) {
     });
   } catch {}
 }
+// Right is a bright ping-pong, wrong is a low double buzz, as on Japanese quiz shows. A streak gets a little run.
+const CHIMES = { ok: [[1319, 0, 0.35], [1047, 0.17, 0.55]], no: [[185, 0, 0.13], [185, 0.19, 0.34]], streak: [[784, 0, 0.3], [988, 0.09, 0.3], [1175, 0.18, 0.3], [1568, 0.27, 0.7]] };
+function chime(kind) {
+  if (!S.set.sound) return;
+  try {
+    const ctx = audio(), low = kind === 'no', t0 = ctx.currentTime + 0.02;
+    for (const [f, at, len] of CHIMES[kind]) for (const [k, loud] of low ? [[1, 0.2], [1.02, 0.14]] : [[1, 0.26], [2, 0.09], [3, 0.03]]) {
+      const o = ctx.createOscillator(), g = ctx.createGain(), t = t0 + at; o.type = low ? 'square' : 'sine'; o.frequency.value = f * k;
+      g.gain.setValueAtTime(0.0001, t); g.gain.linearRampToValueAtTime(loud * (low ? 0.6 : 1), t + 0.008);
+      if (low) g.gain.setValueAtTime(loud * 0.6, t + len - 0.05); g.gain.exponentialRampToValueAtTime(0.0005, t + len);
+      o.connect(g).connect(ctx.destination); o.start(t); o.stop(t + len + 0.02);
+    }
+  } catch {}
+}
+// Praise for 3, 5, 7 and 10 in a row, then every 5: short words first, sayings later.
+let lastCheer = '';
+function cheerFor(n) {
+  if (![3, 5, 7].includes(n) && (n < 10 || n % 5)) return null;
+  const tier = n < 5 ? 1 : n < 7 ? 2 : 3, x = shuffle((INDEX.cheer || []).filter(c => c[0] === tier && c[1] !== lastCheer))[0];
+  if (!x) return null; lastCheer = x[1];
+  return { n, jp: x[1], kana: x[2], ro: x[3], en: x[4], a: x[5] };
+}
 const ICON = n => `<svg><use href="#i-${n}"/></svg>`;
 const clips = []; // things a play button on the page can say
 const sayBtn = (a, text, label = 'Listen') => { clips.push([a, text]); return `<button type="button" class="say${label ? '' : ' mini'}" data-clip="${clips.length - 1}" ${label ? '' : 'aria-label="Listen"'}>${ICON('sound')}${label}</button>`; };
-document.addEventListener('click', e => { const b = e.target.closest('[data-clip]'); if (b) { clearTimeout(autoNext); play(...clips[+b.dataset.clip]); } });
+document.addEventListener('click', e => { const b = e.target.closest('[data-clip]'); if (b) { clearTimeout(autoNext); clearTimeout(cheerTimer); play(...clips[+b.dataset.clip]); } });

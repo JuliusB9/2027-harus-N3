@@ -20,6 +20,10 @@ def main():
         kana.append([k,bank.add('kana',kata(k),0.8,per=200)])
     greet=[('がんばって！','You can do it!'),('よろしく！','Nice to meet you!'),('はじめよう！',"Let's start!"),('いっしょに、れんしゅう！',"Let's practise together!"),('ななころび、やおき','Fall seven times, get up eight.')]
     greet=[[a,romaji(a.replace('、',' ')),b,bank.add('kana',a,per=200)] for a,b in greet]
+    cheer=[]
+    for tier,_,lines in list(sections('cheers.txt')):
+        for l in lines:
+            jp,kn,ro,en=l.split('|'); cheer.append([int(tier),jp,kn,ro,en,bank.add('cheer',spoken(jp.strip('！。'),kn.strip('！。').replace(' ','')),0.95)])
     # words
     packs={'words-themes':[]}; index={'word':[],'kanji':[],'phrase':[]}
     secs=[(a,b,list(c)) for a,b,c in list(sections('themes.txt'))]
@@ -130,7 +134,7 @@ def main():
     for k,r in allk.items():
         rd[k]|={hira(x) for x in K[k]['readings_on']}|{x.strip('-').split('.')[0] for x in K[k]['readings_kun']}|{x.strip('-').replace('.','') for x in K[k]['readings_kun']}
     json.dump({k:sorted(x.strip('-') for x in v) for k,v in rd.items()},open(D+'readings.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
-    index['kana']={k:at[a] for k,a in kana}; index['greet']=[g[:3]+[at[g[3]]] for g in greet]
+    index['kana']={k:at[a] for k,a in kana}; index['cheer']=[c[:5]+[at[c[5]]] for c in cheer]; index['greet']=[g[:3]+[at[g[3]]] for g in greet]
     json.dump(index,open(D+'index.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
     print({n:len(r) for n,r in packs.items()}); print('kanji total',len(allk),'words',len(vocab)+len(packs['words-themes']))
     print('no story N5/N4:',''.join(k for k,r in allk.items() if r['l'] in(5,4) and not r['t']),'| no reading:',[k for k,r in allk.items() if not r['say']][:9])

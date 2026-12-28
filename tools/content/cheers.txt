@@ -1,0 +1,20 @@
+# 1|Three in a row
+いいね！|いいね！|ii ne!|Nice!
+すごい！|すごい！|sugoi!|Amazing!
+その調子！|そのちょうし！|sono choushi!|Keep it up!
+やったね！|やったね！|yatta ne!|You did it!
+よくできました！|よくできました！|yoku dekimashita!|Well done!
+# 2|Five in a row
+素晴らしい！|すばらしい！|subarashii!|Wonderful!
+さすがですね！|さすがですね！|sasuga desu ne!|Just what I'd expect from you!
+お見事！|おみごと！|omigoto!|Splendid!
+完璧です！|かんぺきです！|kanpeki desu!|Perfect!
+絶好調ですね！|ぜっこうちょうですね！|zekkouchou desu ne!|You're on fire!
+# 3|Seven or more in a row: sayings
+継続は力なり。|けいぞくは ちからなり。|keizoku wa chikara nari.|Keeping at it is strength.
+千里の道も一歩から。|せんりの みちも いっぽから。|senri no michi mo ippo kara.|A long journey begins with one step.
+塵も積もれば山となる。|ちりも つもれば やまとなる。|chiri mo tsumoreba yama to naru.|Even dust, piled up, becomes a mountain.
+石の上にも三年。|いしの うえにも さんねん。|ishi no ue ni mo sannen.|Three years on a cold stone will warm it. Patience pays off.
+努力は裏切らない。|どりょくは うらぎらない。|doryoku wa uragiranai.|Hard work won't let you down.
+七転び八起き。|ななころび やおき。|nanakorobi yaoki.|Fall seven times, get up eight.
+為せば成る。|なせば なる。|naseba naru.|Try, and it can be done.

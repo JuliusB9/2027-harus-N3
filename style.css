@@ -222,6 +222,10 @@ select{flex:1;font:700 16px/1.2 "Zen Maru Gothic",sans-serif;min-height:48px;bor
 #hubForm{display:block}#hubKey{font-size:17px;min-height:52px;background:var(--well)}
 #mover{margin-top:12px;padding:4px 14px 6px}#mover .btn{background:var(--panel);width:100%}#mover textarea{background:var(--panel);margin:10px 0 6px;font-size:16px}#mover summary{min-height:44px}#codeNote{padding:8px 0;font-weight:700}
 
+.cheer{width:100%;background:var(--red);color:#fff;border-radius:18px;padding:10px 14px 12px;margin-bottom:8px;display:grid;line-height:1.35;animation:pop .45s cubic-bezier(.3,1.6,.5,1)}
+.cheer>*{text-wrap:balance}.cheer b{font-size:24px;line-height:1.3}.cheer em{font-style:normal;font-weight:900}
+@keyframes pop{from{transform:scale(.7)}}
+
 /* more question types */
 .mid{font-size:38px}.mid.word{font-size:28px}.mid.line{font-size:22px;line-height:1.4}
 .big.line{font-size:clamp(24px,7vw,34px);line-height:1.4}.latin.long{font-size:clamp(20px,6vw,27px);line-height:1.3}

@@ -1,5 +1,5 @@
 // Rounds, tests, handwriting and speaking.
-let screen = 'practice', Q = null, autoNext = 0;
+let screen = 'practice', Q = null, autoNext = 0, cheerTimer = 0;
 const MAIN = ['practice', 'learn', 'test', 'plan'], SCREENS = [...MAIN, 'quiz', 'results', 'lesson'];
 function show(name) {
   screen = name; clearTimeout(autoNext); stopPoster(); stopMic(); hush();
@@ -123,10 +123,11 @@ function renderCard() {
   $('#counter').textContent = `${Q.i + 1}/${Q.cards.length}`;
   $('#combo').hidden = Q.exam || Q.combo < 3; $('#combo').textContent = `${Q.combo} in a row`;
   if (ask) { $('#quizDaruma').innerHTML = daruma(true, false); mood($('#quizDaruma')); }
-  $('#card').innerHTML = Q.kind === 'jlpt' ? jlptHtml(c, ask) : cardHtml(c, ask);
+  $('#card').innerHTML = (!ask && c.cheer ? cheerHtml(c.cheer) : '') + (Q.kind === 'jlpt' ? jlptHtml(c, ask) : cardHtml(c, ask));
   renderAnswers();
   if (ask && !c.played && (Q.mode === 'listen' || c.q?.t === 'L')) { c.played = true; Q.kind === 'jlpt' ? play(c.q.a, c.q.s) : sayItem(ITEMS[c.id]); }
 }
+const cheerHtml = x => `<div class="cheer"><b class="kana" lang="ja">${esc(x.jp)}</b>${x.kana !== x.jp ? `<span lang="ja">${esc(x.kana)}</span>` : ''}<span>${esc(x.ro)}</span><em>${esc(x.en)}</em></div>`;
 const TASK = { pick: { fwd: it => it.type === 'kana' ? 'How do you read this?' : 'What does it mean?', rev: it => ({ kana: 'Which one is it?', kanji: 'Which kanji is it?' })[it.type] || 'How do you say it in Japanese?', read: () => 'How do you read this?' } };
 function cardHtml(c, ask) {
   const it = ITEMS[c.id], m = Q.mode, script = it.type === 'kanji' ? 'the kanji' : isKata(it.kana) ? 'katakana' : 'hiragana';
@@ -169,13 +170,18 @@ function settle(ok, verdict, note = '', given = '') {
   c.before = { stat: S.stats[c.id] && { ...S.stats[c.id] }, combo: Q.combo, best: Q.best, day: S.days[today()] };
   Q.phase = ok ? 'ok' : 'no'; score(ok);
   if (Q.exam) return next();
+  c.cheer = ok ? cheerFor(Q.combo) : null;
   renderCard(); mood($('#quizDaruma'), ok ? 'ok' : 'no');
   if (ok) $('#quizDaruma').querySelectorAll('.pupil').forEach(p => p.classList.remove('off'));
-  beep(ok ? [660, 990] : [240, 190]);
+  chime(!ok ? 'no' : c.cheer ? 'streak' : 'ok');
   const it = ITEMS[c.id], long = Q.kind === 'jlpt' || it.type === 'phrase';
-  if (S.set.sound && c.q?.t !== 'R') setTimeout(() => { if (Q && card() === c && Q.phase !== 'ask') Q.kind === 'jlpt' ? play(c.q.a, c.q.s || c.q.q) : sayItem(it); }, 240);
-  $('#live').textContent = `${verdict}. ${it ? it.ro : c.q.o[0]}`;
-  if (ok && !long && Q.mode !== 'write') autoNext = setTimeout(next, S.set.sound ? 1700 : 1000);
+  // The chime, then the answer, then any praise, each after the one before.
+  const here = () => Q && card() === c && Q.phase !== 'ask', clip = c.q?.t === 'R' ? null : c.q ? c.q.a : it.a;
+  let wait = c.cheer ? 700 : 480; clearTimeout(cheerTimer);
+  if (S.set.sound && clip) { setTimeout(() => { if (here()) Q.kind === 'jlpt' ? play(c.q.a, c.q.s || c.q.q) : sayItem(it); }, wait); wait += clip[2] * 1000 + 350; }
+  if (S.set.sound && c.cheer) { cheerTimer = setTimeout(() => { if (here()) play(c.cheer.a, c.cheer.jp); }, wait); wait += c.cheer.a[2] * 1000; }
+  $('#live').textContent = `${verdict}. ${it ? it.ro : c.q.o[0]}${c.cheer ? `. ${c.cheer.n} in a row. ${c.cheer.en}` : ''}`;
+  if (ok && !long && Q.mode !== 'write') autoNext = setTimeout(next, S.set.sound ? wait + (c.cheer ? 1200 : 500) : c.cheer ? 2800 : 1000);
   else $('#nextBtn')?.focus({ preventScroll: true });
   if (!ok || Q.mode === 'write') $('#nextBtn')?.scrollIntoView({ block: 'nearest' });
 }
@@ -201,7 +207,7 @@ function overrule(ok) {
   score(ok); next();
 }
 function next() {
-  clearTimeout(autoNext); hush();
+  clearTimeout(autoNext); clearTimeout(cheerTimer); hush();
   if (screen !== 'quiz' || Q.phase === 'ask') return;
   Q.phase = 'ask';
   if (++Q.i >= Q.cards.length) return finish();

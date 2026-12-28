@@ -30,7 +30,7 @@ Progress is kept in the browser. In Plan, under Saved progress, it can also be s
 | `recognizer.js` | checks handwriting against the model strokes |
 | `strokes.js`, `art.js` | kana and picture kanji strokes, and the drawings under them |
 | `data/`, `audio/` | generated word, kanji, sentence and question data, and the voice clips |
-| `tools/content/` | the hand-written themes, sentences, questions and kanji stories |
+| `tools/content/` | the hand-written themes, sentences, questions, praise and kanji stories |
 
 To change words, sentences or questions, edit `tools/content/` and rebuild. This takes a few minutes and needs `ffmpeg` and `pip install pyopenjtalk-plus numpy`. Put these in `tools/src/`:
 
