@@ -25,6 +25,7 @@ Progress is kept in the browser. In Plan, under Saved progress, it can also be s
 |---|---|
 | `core.js` | kana, romaji, data loading, saved progress, sound |
 | `quiz.js` | rounds, handwriting pad, speaking, JLPT questions, results |
+| `looks.js` | how the daruma changes at 10, 50, 100, 200, 500, 700, 1,000 and every next 1,000 |
 | `speak.js` | listening, checking what was said, and the microphone check |
 | `app.js` | the Practice, Learn, Test and Plan screens, and kanji lessons |
 | `recognizer.js` | checks handwriting against the model strokes |

@@ -11,21 +11,23 @@ function show(name) {
 
 /* ---------- drawings ---------- */
 const eye = (x, on) => `<g class="eye"><circle cx="${x}" cy="100" r="22" fill="#fff" stroke="#23120f" stroke-width="4"/><circle class="pupil${on ? '' : ' off'}" cx="${x}" cy="101" r="12" fill="#23120f"/></g>`;
-const daruma = (left, right) => `<svg viewBox="0 0 240 236" aria-hidden="true">
+const daruma = (left, right, look = lookOf(S.darumas)) => { const [body, side, shine, trim, text] = coatOf(look); return `<svg viewBox="0 0 240 236" aria-hidden="true">
+  ${behind(look)}
   <g clip-path="url(#body-clip)">
-    <path d="M0 0h240v240H0z" fill="#d9272e"/><path d="M196 0c26 70 14 170-52 240h110V0Z" fill="#a5161f"/>
-    <path d="M36 74C46 40 70 24 96 20 66 34 50 56 44 84Z" fill="#f4625c"/>
-    <path d="M120 58c24-20 82-14 82 40 0 34-32 54-82 54s-82-20-82-54c0-54 58-60 82-40Z" fill="#fde3c8" stroke="#ffc91f" stroke-width="7"/>
-    <path d="M22 168c16 0 26 12 26 34M218 168c-16 0-26 12-26 34M6 188c14 0 22 8 24 22M234 188c-14 0-22 8-24 22" fill="none" stroke="#ffc91f" stroke-width="7" stroke-linecap="round"/>
-    <path d="M78 236c0-36 16-66 42-66s42 30 42 66" fill="#ffc91f"/>
-    <text x="120" y="222" text-anchor="middle" font-family="'Dela Gothic One',sans-serif" font-size="29" fill="#a5161f">かな</text>
+    <path d="M0 0h240v240H0z" fill="${body}"/><path d="M196 0c26 70 14 170-52 240h110V0Z" fill="${side}"/>
+    <path d="M36 74C46 40 70 24 96 20 66 34 50 56 44 84Z" fill="${shine}"/>
+    <path d="M120 58c24-20 82-14 82 40 0 34-32 54-82 54s-82-20-82-54c0-54 58-60 82-40Z" fill="#fde3c8" stroke="${trim}" stroke-width="7"/>
+    <path d="M22 168c16 0 26 12 26 34M218 168c-16 0-26 12-26 34M6 188c14 0 22 8 24 22M234 188c-14 0-22 8-24 22" fill="none" stroke="${trim}" stroke-width="7" stroke-linecap="round"/>
+    <path d="M78 236c0-36 16-66 42-66s42 30 42 66" fill="${trim}"/>
+    <text x="120" y="222" text-anchor="middle" font-family="'Dela Gothic One',sans-serif" font-size="29" fill="${text}">かな</text>
   </g>
   <path d="M54 76c8-18 34-20 52-6-16-3-28 0-36 10-6 4-14 3-16-4ZM186 76c-8-18-34-20-52-6 16-3 28 0 36 10 6 4 14 3 16-4Z" fill="#23120f"/>
   ${eye(84, left)}${eye(156, right)}
   <path d="M120 106c5 8 9 13 5 16-3 2-7 2-10 0-4-3 0-8 5-16Z" fill="#e9a583"/>
   <path d="M112 130c-14-6-32-4-44 8 14-2 20 6 40 0ZM128 130c14-6 32-4 44 8-14-2-20 6-40 0Z" fill="#23120f"/>
   <path d="M108 139q12 8 24 0" fill="none" stroke="#a5161f" stroke-width="5" stroke-linecap="round"/>
-</svg>`;
+  ${headwear(look)}
+</svg>`; };
 function mood(el, cls) { el.classList.remove('ok', 'no'); void el.offsetWidth; if (cls) el.classList.add(cls); }
 const inkPath = s => s.length === 1 ? `M${s[0]}l.1 .1` : 'M' + s.map(p => p.map(n => n.toFixed(1)).join(' ')).join('L');
 function modelStrokes(ch, cls, animate, numbers) {
@@ -340,16 +342,19 @@ async function startJlpt(lv, section, count, exam) {
 /* ---------- results ---------- */
 function finish() {
   Q.pct = Math.round(Q.right / Q.first * 100); Q.won = Q.pct >= 80 && Q.planned >= 5;
-  if (Q.won) S.darumas++;
+  if (Q.won) { S.darumas++; Q.grew = lookOf(S.darumas) > lookOf(S.darumas - 1); }
   if (Q.key) { const old = S.tests[Q.key]; S.tests[Q.key] = { best: Math.max(old?.best || 0, Q.pct), last: Q.pct, n: (old?.n || 0) + 1, t: Date.now() }; }
   save(); push(); renderResults(); show('results');
-  if (Q.won) { beep([523, 659, 784, 1046]); mood($('#endDaruma'), 'ok'); setTimeout(() => $('#endDaruma .pupil.off')?.classList.remove('off'), 250); }
+  if (Q.won) { beep([523, 659, 784, 1046]); mood($('#endDaruma'), 'ok'); setTimeout(() => $('#endDaruma .pupil.off')?.classList.remove('off'), 250);
+    // A new look: show the old one first, then change in front of the learner.
+    if (Q.grew) setTimeout(() => { if (screen !== 'results') return; const e = $('#endDaruma'); e.innerHTML = daruma(true, true); e.classList.remove('ok'); void e.offsetWidth; e.classList.add('grew'); chime('streak'); }, 1100);
+  }
 }
 const tile = id => { const it = ITEMS[id]; return `<button type="button" data-open="${esc(id)}"><span class="kana${it.show.length > 5 ? ' line' : it.show.length > 2 ? ' word' : ''}" lang="ja">${esc(it.show)}</span>${esc(it.ro)}${it.type === 'kana' ? '' : `<br>${esc(it.en)}`}</button>`; };
 function renderResults() {
-  $('#endDaruma').innerHTML = daruma(true, false);
-  $('#endTitle').textContent = Q.won ? 'You earned a daruma!' : Q.pct >= 80 ? 'It stuck!' : Q.pct >= 50 ? 'Almost there!' : 'Get up and try again!';
-  $('#endText').textContent = `${Q.name ? Q.name + ': ' : ''}${Q.right} of ${Q.first} right${Q.exam ? '' : ' on the first try'}, ${Q.pct}%. ` + (Q.won ? `Its second eye is filled in. You have ${S.darumas} now.` : Q.planned >= 5 ? 'Reach 80% to fill in its second eye.' : '');
+  $('#endDaruma').classList.remove('grew'); $('#endDaruma').innerHTML = daruma(true, false, lookOf(S.darumas - (Q.grew ? 1 : 0)));
+  $('#endTitle').textContent = Q.grew ? 'Your daruma has a new look!' : Q.won ? 'You earned a daruma!' : Q.pct >= 80 ? 'It stuck!' : Q.pct >= 50 ? 'Almost there!' : 'Get up and try again!';
+  $('#endText').textContent = `${Q.name ? Q.name + ': ' : ''}${Q.right} of ${Q.first} right${Q.exam ? '' : ' on the first try'}, ${Q.pct}%. ` + (Q.won ? Q.grew ? `${S.darumas.toLocaleString('en')} darumas, so it got ${lookName(lookOf(S.darumas))}. Next look at ${nextLook(S.darumas).toLocaleString('en')}.` : `Its second eye is filled in. You have ${S.darumas} now, and its look changes at ${nextLook(S.darumas).toLocaleString('en')}.` : Q.planned >= 5 ? 'Reach 80% to fill in its second eye.' : '');
   const wrong = Q.cards.filter(c => c.ok === false && !c.again);
   $('#endMissed').innerHTML = !wrong.length ? '' : Q.kind === 'jlpt'
     ? `<h3>Review these</h3>${wrong.map(({ q, given }) => `<div class="review"><p lang="ja" class="kana">${esc(q.t === 'L' ? q.q : q.q.replace('＿', '＿＿'))}</p><p><b>${esc(q.o[0])}</b>${given ? `, you chose ${esc(given)}` : ''}</p><p>${esc(q.x)}</p>${q.t === 'L' ? `<p lang="ja">${esc(q.s)}</p>` : ''}${sayBtn(q.a, q.s || q.kn)}</div>`).join('')}`

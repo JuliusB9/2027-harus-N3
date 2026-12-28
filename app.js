@@ -28,8 +28,9 @@ function renderPractice() {
   if (!dirOptions().some(d => d[0] === s.dir)) s.dir = 'fwd';
   $('#soundBtn').innerHTML = ICON(s.sound ? 'sound' : 'mute'); $('#soundBtn').setAttribute('aria-label', s.sound ? 'Turn automatic sound off' : 'Turn automatic sound on');
   showGreet(); sway();
+  $('#homeDaruma').classList.toggle('hat', lookOf(S.darumas) > 0);
   $('#homeDaruma').innerHTML = daruma(true, !!S.days[today()]);
-  $('#tally').innerHTML = `<div><dt>Day streak</dt><dd>${streak()}</dd></div><div><dt>Daruma</dt><dd>${S.darumas}</dd></div>`;
+  $('#tally').innerHTML = `<div><dt>Day streak</dt><dd>${streak()}</dd></div><div><dt>Daruma</dt><dd>${S.darumas}<small aria-label="of ${nextLook(S.darumas)} for a new look">/${nextLook(S.darumas)}</small></dd></div>`;
   document.querySelectorAll('#setup [data-k]').forEach(el => { const k = el.dataset.k; seg(el, k === 'dir' ? dirOptions() : k === 'mode' && p === 'phrase' ? OPTIONS.mode.filter(m => m[0] !== 'write') : OPTIONS[k], s[k]); });
   $('#scriptField').hidden = p !== 'kana'; $('#dirField').hidden = s.mode !== 'pick';
   $('#hintField').hidden = p === 'kana' || s.mode !== 'write'; $('#furiField').hidden = !((p === 'word' || p === 'phrase') && ['pick', 'speak'].includes(s.mode));

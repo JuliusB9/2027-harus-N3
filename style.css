@@ -35,6 +35,8 @@ a{color:inherit}
 @keyframes blink{0%,93%,100%{transform:none}96%{transform:scaleY(.08)}}
 .daruma.ok svg{animation:hop .5s}
 .daruma.no svg{animation:wobble .7s}
+.daruma.grew svg{animation:grow .9s cubic-bezier(.3,1.6,.5,1)}
+@keyframes grow{0%{transform:scale(.55) rotate(-14deg);filter:brightness(2.200)}60%{transform:scale(1.080) rotate(4deg)}}
 @keyframes hop{40%{transform:translateY(-9%) rotate(3deg)}}
 @keyframes wobble{20%{transform:rotate(-13deg)}50%{transform:rotate(9deg)}75%{transform:rotate(-4deg)}}
 
@@ -42,13 +44,14 @@ a{color:inherit}
 .hero{padding:16px 16px 0;position:relative;overflow:hidden}
 .hero header{display:flex;justify-content:space-between;align-items:center;gap:12px}
 .hero .daruma{width:min(62vw,290px);margin:14px auto -34px}
+.hero .daruma.hat{margin-top:50px}
 .bubble{background:var(--panel);border-radius:18px;padding:10px 16px;margin:14px auto 0;width:fit-content;position:relative;text-align:center}
 .bubble::after{content:"";position:absolute;left:50%;bottom:-9px;width:20px;height:20px;margin-left:-10px;background:inherit;transform:rotate(45deg);border-radius:4px}
 .bubble b{display:block;font-size:20px;line-height:1.3}
 .bubble span{color:var(--soft)}
 #tally{position:absolute;inset:auto 16px 14px;display:flex;justify-content:space-between;margin:0;z-index:1;pointer-events:none}
 #tally div{background:var(--panel);border-radius:14px;padding:6px 12px;text-align:center}
-#tally dt{font-size:13px;line-height:1.2;color:var(--soft)}#tally dd{margin:0;font-weight:900;font-size:22px;line-height:1.2}
+#tally dt{font-size:13px;line-height:1.2;color:var(--soft)}#tally dd{margin:0;font-weight:900;font-size:22px;line-height:1.2}#tally small{font-size:14px;font-weight:700;color:var(--soft)}
 .sheet{background:var(--panel);border-radius:28px 28px 0 0;padding:22px 16px 0;position:relative;z-index:2}
 form{display:grid;gap:18px}
 fieldset{border:0;margin:0;padding:0}
@@ -263,6 +266,7 @@ details{width:100%;background:var(--well);border-radius:14px;padding:4px 14px}su
   #practice .startbar{bottom:0}
   #practice .hero{display:flex;flex-direction:column;padding:32px 32px 0}
   #practice .hero .daruma{width:min(100%,64vh);margin:18px auto -14px}
+  #practice .hero .daruma.hat{margin-top:76px;width:min(80%,50vh)}
   #practice .bubble{margin-top:auto}
   #practice .sheet{border-radius:36px 0 0 36px;padding:32px 40px 0;overflow-y:auto}
   form{grid-template-columns:1fr 1fr}.wide{grid-column:1/-1}
